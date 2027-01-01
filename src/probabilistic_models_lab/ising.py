@@ -17,6 +17,16 @@ class Beliefs:
 
 
 @dataclass(frozen=True)
+class ExactStats:
+    """Entry k of magnetization is P(mean spin = 2k/n - 1)."""
+
+    log_z: float
+    positive: np.ndarray
+    agreement: float
+    magnetization: np.ndarray
+
+
+@dataclass(frozen=True)
 class Ising:
     """p(s) proportional to exp(h @ s + s @ J @ s / 2), s_i in {-1, 1}."""
 
@@ -45,15 +55,30 @@ class Ising:
         ]
         return unary + pairs
 
-    def exact(self):
-        """Enumerate all configurations of a tiny model as an independent reference."""
+    def _enumerate(self):
         n = len(self.fields)
         if n > 16:
             raise ValueError("Exact enumeration is limited to 16 spins")
         states = np.array(list(product((-1.0, 1.0), repeat=n)))
         scores = states @ self.fields + 0.5 * ((states @ self.J) * states).sum(1)
-        p = np.exp(scores - logsumexp(scores))
+        log_z = float(logsumexp(scores))
+        return states, np.exp(scores - log_z), log_z
+
+    def exact(self):
+        """Enumerate all configurations of a tiny model as an independent reference."""
+        states, p, _ = self._enumerate()
         return p @ (states > 0)
+
+    def exact_stats(self, pairs):
+        """Summarize the joint distribution, including pairs whose coupling is zero."""
+        states, p, log_z = self._enumerate()
+        positive = states > 0
+        return ExactStats(
+            log_z,
+            p @ positive,
+            float(p @ agreement(states, pairs)),
+            np.bincount(positive.sum(axis=1), weights=p),
+        )
 
     def propagate(self, damping=0.0, tolerance=1e-10, max_steps=250):
         """Synchronous sum-product. Messages store half the log odds.
@@ -80,6 +105,14 @@ class Ising:
         positive = expit(2 * (self.fields + messages.sum(0)))
         return Beliefs(positive, np.array(residuals), residuals[-1] <= tolerance)
 
+    def _gibbs_sweep(self, state, rng):
+        """Update one state or a batch in place, reusing each new spin immediately."""
+        order = rng.permutation(len(self.fields))
+        uniforms = rng.random((len(order), *state.shape[:-1]))
+        for i, u in zip(order, uniforms, strict=True):
+            p = expit(2 * (self.fields[i] + state @ self.J[i]))
+            state[..., i] = 2 * (u < p) - 1
+
     def gibbs(self, draws, burn, rng, chains=4, initial=None):
         """One random-permutation sweep per draw, vectorized across chains."""
         if min(draws, chains) < 1 or burn < 0:
@@ -94,12 +127,52 @@ class Ising:
         state = state.astype(np.int8)
         samples = np.empty((chains, draws, n), dtype=np.int8)
         for sweep in range(draws + burn):
-            for i in rng.permutation(n):
-                p = expit(2 * (self.fields[i] + state @ self.J[i]))
-                state[:, i] = np.where(rng.random(chains) < p, 1, -1)
+            self._gibbs_sweep(state, rng)
             if sweep >= burn:
                 samples[:, sweep - burn] = state
         return samples
+
+
+def grid_pairs(shape):
+    """Horizontal and vertical neighbors by row-major index, independent of coupling."""
+    rows, cols = shape
+    if min(rows, cols) < 1:
+        raise ValueError("Expected a nonempty rectangular grid")
+    ids = np.arange(rows * cols).reshape(shape)
+    vertical = np.column_stack((ids[:-1, :].ravel(), ids[1:, :].ravel()))
+    horizontal = np.column_stack((ids[:, :-1].ravel(), ids[:, 1:].ravel()))
+    return np.concatenate((vertical, horizontal))
+
+
+def _pair_indices(pairs, n):
+    pairs = np.asarray(pairs)
+    if (
+        pairs.ndim != 2
+        or pairs.shape[1] != 2
+        or not pairs.size
+        or not np.issubdtype(pairs.dtype, np.integer)
+        or pairs.min() < 0
+        or pairs.max() >= n
+        or np.any(pairs[:, 0] == pairs[:, 1])
+    ):
+        raise ValueError("Expected one or more pairs of distinct node indices")
+    return pairs.T
+
+
+def agreement(samples, pairs):
+    """Fraction of pairs agreeing in each draw, with spins on the last axis."""
+    samples = np.asarray(samples)
+    i, j = _pair_indices(pairs, samples.shape[-1])
+    return (samples[..., i] == samples[..., j]).mean(axis=-1)
+
+
+def product_agreement(means, pairs):
+    """Expected agreement under independent spins with the given means."""
+    means = np.asarray(means, dtype=float)
+    if means.ndim != 1 or not np.all(abs(means) <= 1):
+        raise ValueError("Expected one mean in [-1, 1] per spin")
+    i, j = _pair_indices(pairs, len(means))
+    return float((1 + (means[i] * means[j]).mean()) / 2)
 
 
 def grid(fields, coupling):
@@ -107,10 +180,9 @@ def grid(fields, coupling):
     fields = np.asarray(fields, dtype=float)
     if fields.ndim != 2 or not fields.size:
         raise ValueError("Expected a nonempty rectangular field")
-    ids = np.arange(fields.size).reshape(fields.shape)
+    i, j = grid_pairs(fields.shape).T
     J = np.zeros((fields.size, fields.size))
-    J[ids[:-1, :], ids[1:, :]] = coupling
-    J[ids[:, :-1], ids[:, 1:]] = coupling
+    J[i, j] = coupling
     return Ising(fields.ravel(), J + J.T)
 
 
