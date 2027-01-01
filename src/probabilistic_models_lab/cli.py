@@ -13,13 +13,15 @@ import numpy as np
 from threadpoolctl import threadpool_limits
 
 from . import __version__
-from .experiments import benchmark
+from .experiments import DEFAULT_FLIP, benchmark, ising_settings
+from .ising_report import ising_report, plot_ising, plot_traces
 
 TITLES = {
     "graphs": "Grid marginals",
     "series": "Predicting latency",
     "tracking": "Tracking position",
     "digits": "Digit probabilities",
+    "ising": "Ising marginals and dependence",
 }
 NOTES = {
     "graphs": "Mean and maximum absolute differences from exact enumeration across nine nodes. "
@@ -44,7 +46,7 @@ def group(records):
     return result
 
 
-def report(groups, seeds, quick):
+def report(groups, seeds, quick, *, flip_probability=DEFAULT_FLIP):
     lines = [
         "# Inference experiments",
         "",
@@ -60,6 +62,9 @@ def report(groups, seeds, quick):
         "",
     ]
     for name, methods in groups.items():
+        if name == "ising":
+            lines.extend(ising_report(methods, seeds, ising_settings(quick, flip_probability)))
+            continue
         keys = list(dict.fromkeys(k for metrics in methods.values() for k in metrics))
         lines.extend(
             [
@@ -96,12 +101,19 @@ def plot(groups, path):
     from .plots import BLUE, ORANGE, TEAL, VIOLET, style
 
     style()
-    cols = min(2, len(groups))
-    rows = (len(groups) + cols - 1) // cols
+    # The Ising comparison uses two adjacent panels, one for each set of fields.
+    single = [(name, methods) for name, methods in groups.items() if name != "ising"]
+    count = len(single) + (2 if "ising" in groups else 0)
+    cols = min(2, count)
+    rows = (count + cols - 1) // cols
     fig, axes = plt.subplots(
         rows, cols, figsize=(5.9 * cols, 3.7 * rows), squeeze=False, layout="constrained"
     )
-    for ax, (name, methods) in zip(axes.flat, groups.items(), strict=True):
+    if "ising" in groups:
+        plot_ising(axes.flat[len(single) : count], groups["ising"])
+    for unused in axes.flat[count:]:
+        unused.set_visible(False)
+    for ax, (name, methods) in zip(axes.flat[: len(single)], single, strict=True):
         ax.set_title(TITLES[name], loc="left")
         ax.grid(axis="y")
         if name == "graphs":
@@ -117,7 +129,9 @@ def plot(groups, path):
                 xticks=xs,
                 xlabel="Neighbor coupling J",
                 ylabel="Mean absolute error",
-                yscale="log",
+                yscale="log"
+                if all(v > 0 for m in methods.values() for v in m["mae"])
+                else "linear",
             )
             ax.legend()
         elif name == "digits":
@@ -161,10 +175,23 @@ def plot(groups, path):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("study", choices=["all", *TITLES], default="all", nargs="?")
-    parser.add_argument("--seeds", nargs="+", type=int, default=[7])
+    parser.add_argument(
+        "--seeds", nargs="+", type=int, help="Default 7, or 7 19 41 for full all/ising"
+    )
     parser.add_argument("--quick", action="store_true", help="Shorten stochastic experiments")
+    parser.add_argument(
+        "--flip-probability",
+        type=float,
+        help=f"Chance of a global proposal after each sweep in ising (default {DEFAULT_FLIP})",
+    )
     parser.add_argument("--output", type=Path, help="New or empty report directory")
     args = parser.parse_args(argv)
+    if args.seeds is None:
+        args.seeds = [7, 19, 41] if args.study in ("all", "ising") and not args.quick else [7]
+    if args.flip_probability is None:
+        args.flip_probability = DEFAULT_FLIP
+    elif args.study not in ("all", "ising") or not 0 <= args.flip_probability <= 1:
+        parser.error("Use --flip-probability in [0, 1] with ising or all")
     if len(set(args.seeds)) != len(args.seeds) or min(args.seeds) < 0:
         parser.error("Choose distinct, nonnegative seeds")
     out = args.output or Path("runs") / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
@@ -173,12 +200,16 @@ def main(argv=None):
     out.mkdir(parents=True, exist_ok=True)
     records = []
     with threadpool_limits(limits=1):
-        for row in benchmark(args.study, args.seeds, args.quick):
+        for row in benchmark(
+            args.study, args.seeds, args.quick, flip_probability=args.flip_probability
+        ):
             print(
                 row.study,
                 row.method,
                 row.seed if row.seed is not None else "fixed",
-                " ".join(f"{k}={v:.5f}" for k, v in row.scores.items()),
+                " ".join(
+                    f"{k}={v:.5f}" if v is not None else f"{k}=—" for k, v in row.scores.items()
+                ),
                 flush=True,
             )
             records.append(row)
@@ -191,6 +222,10 @@ def main(argv=None):
         "packages": {p: version(p) for p in ("numpy", "scipy", "scikit-learn", "matplotlib")},
         "records": [r.as_dict() for r in records],
     }
+    if args.study in ("all", "ising"):
+        meta["ising_settings"] = ising_settings(args.quick, args.flip_probability)
+        traces = {r.details["trace_key"]: r.traces for r in records if r.traces is not None}
+        np.savez_compressed(out / "traces.npz", **traces)
     (out / "results.json").write_text(
         json.dumps(meta, indent=2, allow_nan=False) + "\n", encoding="utf-8"
     )
@@ -202,5 +237,8 @@ def main(argv=None):
                 writer.writerow([r.study, r.method, r.seed, k, v])
     groups = group(records)
     plot(groups, out / "comparison.png")
-    (out / "README.md").write_text(report(groups, args.seeds, args.quick), encoding="utf-8")
+    if "ising" in groups:
+        plot_traces(records, args.seeds[0], out / "traces.png")
+    markdown = report(groups, args.seeds, args.quick, flip_probability=args.flip_probability)
+    (out / "README.md").write_text(markdown, encoding="utf-8")
     print(f"Saved report in {out}")

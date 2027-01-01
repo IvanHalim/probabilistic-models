@@ -1,36 +1,36 @@
 study,method,seed,metric,value
-graphs,BP 0.25,,mae,0.001039610109783959
-graphs,BP 0.25,,max_error,0.0022141438373003974
+graphs,BP 0.25,,mae,0.0010396101097838173
+graphs,BP 0.25,,max_error,0.0022141438373006195
 graphs,BP 0.25,,iterations,28
 graphs,BP 0.25,,converged,1
-graphs,Gibbs 0.25,7,mae,0.004782340201660986
-graphs,Gibbs 0.25,7,max_error,0.013513576954123696
-graphs,Gibbs 0.25,19,mae,0.003618637782459793
-graphs,Gibbs 0.25,19,max_error,0.010163052023889674
-graphs,Gibbs 0.25,41,mae,0.00440976898757594
-graphs,Gibbs 0.25,41,max_error,0.009285521620236992
-graphs,BP 0.50,,mae,0.019802955000861235
-graphs,BP 0.50,,max_error,0.03766862639134333
+graphs,Gibbs 0.25,7,mae,0.0047823402016610546
+graphs,Gibbs 0.25,7,max_error,0.013513576954123196
+graphs,Gibbs 0.25,19,mae,0.0036186377824598856
+graphs,Gibbs 0.25,19,max_error,0.010163052023890007
+graphs,Gibbs 0.25,41,mae,0.004409768987575909
+graphs,Gibbs 0.25,41,max_error,0.00928552162023677
+graphs,BP 0.50,,mae,0.019802955000861266
+graphs,BP 0.50,,max_error,0.037668626391343274
 graphs,BP 0.50,,iterations,71
 graphs,BP 0.50,,converged,1
-graphs,Gibbs 0.50,7,mae,0.005501034397969784
+graphs,Gibbs 0.50,7,mae,0.00550103439796979
 graphs,Gibbs 0.50,7,max_error,0.010554539234656157
-graphs,Gibbs 0.50,19,mae,0.0033224660741699966
-graphs,Gibbs 0.50,19,max_error,0.008939528362842841
-graphs,Gibbs 0.50,41,mae,0.005074727350080854
-graphs,Gibbs 0.50,41,max_error,0.00859929314950969
+graphs,Gibbs 0.50,19,mae,0.0033224660741700642
+graphs,Gibbs 0.50,19,max_error,0.00893952836284273
+graphs,Gibbs 0.50,41,mae,0.005074727350080898
+graphs,Gibbs 0.50,41,max_error,0.008599293149510245
 graphs,BP 0.85,,mae,0.3791520859813422
 graphs,BP 0.85,,max_error,0.43164831853353297
 graphs,BP 0.85,,iterations,137
 graphs,BP 0.85,,converged,1
-graphs,Gibbs 0.85,7,mae,0.02842163881544489
+graphs,Gibbs 0.85,7,mae,0.028421638815444912
 graphs,Gibbs 0.85,7,max_error,0.032547933960800524
-graphs,Gibbs 0.85,19,mae,0.13245799081418475
+graphs,Gibbs 0.85,19,mae,0.13245799081418472
 graphs,Gibbs 0.85,19,max_error,0.14576767969661059
-graphs,Gibbs 0.85,41,mae,0.020096879703073618
+graphs,Gibbs 0.85,41,mae,0.020096879703073597
 graphs,Gibbs 0.85,41,max_error,0.023066356309633163
 series,IID,7,nll,0.9672242322536189
-series,Baum-Welch,7,nll,0.7878168338529766
+series,Baum-Welch,7,nll,0.7878168338529767
 series,Known HMM,7,nll,0.7820213185494668
 series,Known HMM,7,filtered_acc,0.9388888888888889
 series,Known HMM,7,smoothed_acc,0.9583333333333334
@@ -46,36 +46,36 @@ series,Known HMM,41,filtered_acc,0.9277777777777778
 series,Known HMM,41,smoothed_acc,0.9527777777777777
 tracking,Kalman,7,position_rmse,0.6459252338861403
 tracking,RTS,7,position_rmse,0.4038013004978966
-tracking,PF 64,7,position_rmse,0.6408123321763801
-tracking,PF 64,7,filter_rmse,0.1934689414448129
+tracking,PF 64,7,position_rmse,0.6408123321763799
+tracking,PF 64,7,filter_rmse,0.19346894144481278
 tracking,PF 64,7,resamples,19
-tracking,PF 256,7,position_rmse,0.7246634946383734
-tracking,PF 256,7,filter_rmse,0.1785199766056817
+tracking,PF 256,7,position_rmse,0.7246634946383739
+tracking,PF 256,7,filter_rmse,0.17851997660568134
 tracking,PF 256,7,resamples,19
-tracking,PF 1024,7,position_rmse,0.6390712370486533
-tracking,PF 1024,7,filter_rmse,0.03615300141045472
+tracking,PF 1024,7,position_rmse,0.6390712370486534
+tracking,PF 1024,7,filter_rmse,0.03615300141045495
 tracking,PF 1024,7,resamples,20
 tracking,Kalman,19,position_rmse,0.6526314267652158
 tracking,RTS,19,position_rmse,0.622302839987307
-tracking,PF 64,19,position_rmse,0.6507242730046174
-tracking,PF 64,19,filter_rmse,0.1413216490574216
+tracking,PF 64,19,position_rmse,0.650724273004617
+tracking,PF 64,19,filter_rmse,0.14132164905742167
 tracking,PF 64,19,resamples,15
-tracking,PF 256,19,position_rmse,0.6540666178991721
-tracking,PF 256,19,filter_rmse,0.08199725661427389
+tracking,PF 256,19,position_rmse,0.6540666178991712
+tracking,PF 256,19,filter_rmse,0.08199725661427437
 tracking,PF 256,19,resamples,16
-tracking,PF 1024,19,position_rmse,0.6485936180857299
-tracking,PF 1024,19,filter_rmse,0.051956728300565545
+tracking,PF 1024,19,position_rmse,0.6485936180857272
+tracking,PF 1024,19,filter_rmse,0.05195672830056304
 tracking,PF 1024,19,resamples,17
 tracking,Kalman,41,position_rmse,0.5415304673271706
 tracking,RTS,41,position_rmse,0.4438077588768491
-tracking,PF 64,41,position_rmse,0.8495369588167956
-tracking,PF 64,41,filter_rmse,0.5808915515460198
+tracking,PF 64,41,position_rmse,0.8495369588167949
+tracking,PF 64,41,filter_rmse,0.5808915515460171
 tracking,PF 64,41,resamples,19
-tracking,PF 256,41,position_rmse,0.5310852249047469
-tracking,PF 256,41,filter_rmse,0.10241547863730112
+tracking,PF 256,41,position_rmse,0.5310852249047476
+tracking,PF 256,41,filter_rmse,0.10241547863730577
 tracking,PF 256,41,resamples,16
-tracking,PF 1024,41,position_rmse,0.5498358579553024
-tracking,PF 1024,41,filter_rmse,0.039420572283096485
+tracking,PF 1024,41,position_rmse,0.5498358579553029
+tracking,PF 1024,41,filter_rmse,0.03942057228310604
 tracking,PF 1024,41,resamples,16
 digits,NB,,accuracy,0.8851851851851852
 digits,NB,,log_loss,0.6699037273294811
@@ -105,3 +105,1971 @@ digits,TAN scaled,,masked_accuracy,0.9037037037037037
 digits,TAN scaled,,masked_log_loss,0.31200773720299735
 digits,TAN scaled,,masked_brier,0.14841194125016527
 digits,TAN scaled,,temperature,1.9893773324792534
+ising,zero 0.00 Exact,,log_z,6.238324625039508
+ising,zero 0.00 Exact,,mean_positive,0.5
+ising,zero 0.00 Exact,,mae,0.0
+ising,zero 0.00 Exact,,max_error,0.0
+ising,zero 0.00 Exact,,agreement,0.5
+ising,zero 0.00 Exact,,agreement_error,0.0
+ising,zero 0.00 Exact,,mean_magnetization,0.0
+ising,zero 0.00 Exact,,magnetization_tv,0.0
+ising,zero 0.00 BP,,converged,1
+ising,zero 0.00 BP,,iterations,1
+ising,zero 0.00 BP,,residual,0.0
+ising,zero 0.00 BP,,mean_positive,0.5
+ising,zero 0.00 BP,,mae,0.0
+ising,zero 0.00 BP,,max_error,0.0
+ising,zero 0.00 BP,,agreement,
+ising,zero 0.00 BP,,agreement_error,
+ising,zero 0.00 BP,,mean_magnetization,0.0
+ising,zero 0.00 BP,,magnetization_tv,
+ising,zero 0.00 MF (-0.9),,iterations,2
+ising,zero 0.00 MF (-0.9),,converged,1
+ising,zero 0.00 MF (-0.9),,max_change,0.0
+ising,zero 0.00 MF (-0.9),,elbo,6.238324625039508
+ising,zero 0.00 MF (-0.9),,reverse_kl,0.0
+ising,zero 0.00 MF (-0.9),,mean_positive,0.5
+ising,zero 0.00 MF (-0.9),,mae,0.0
+ising,zero 0.00 MF (-0.9),,max_error,0.0
+ising,zero 0.00 MF (-0.9),,agreement,0.5
+ising,zero 0.00 MF (-0.9),,agreement_error,0.0
+ising,zero 0.00 MF (-0.9),,mean_magnetization,0.0
+ising,zero 0.00 MF (-0.9),,magnetization_tv,0.0
+ising,zero 0.00 MF (0.0),,iterations,1
+ising,zero 0.00 MF (0.0),,converged,1
+ising,zero 0.00 MF (0.0),,max_change,0.0
+ising,zero 0.00 MF (0.0),,elbo,6.238324625039508
+ising,zero 0.00 MF (0.0),,reverse_kl,0.0
+ising,zero 0.00 MF (0.0),,mean_positive,0.5
+ising,zero 0.00 MF (0.0),,mae,0.0
+ising,zero 0.00 MF (0.0),,max_error,0.0
+ising,zero 0.00 MF (0.0),,agreement,0.5
+ising,zero 0.00 MF (0.0),,agreement_error,0.0
+ising,zero 0.00 MF (0.0),,mean_magnetization,0.0
+ising,zero 0.00 MF (0.0),,magnetization_tv,0.0
+ising,zero 0.00 MF (0.9),,iterations,2
+ising,zero 0.00 MF (0.9),,converged,1
+ising,zero 0.00 MF (0.9),,max_change,0.0
+ising,zero 0.00 MF (0.9),,elbo,6.238324625039508
+ising,zero 0.00 MF (0.9),,reverse_kl,0.0
+ising,zero 0.00 MF (0.9),,mean_positive,0.5
+ising,zero 0.00 MF (0.9),,mae,0.0
+ising,zero 0.00 MF (0.9),,max_error,0.0
+ising,zero 0.00 MF (0.9),,agreement,0.5
+ising,zero 0.00 MF (0.9),,agreement_error,0.0
+ising,zero 0.00 MF (0.9),,mean_magnetization,0.0
+ising,zero 0.00 MF (0.9),,magnetization_tv,0.0
+ising,zero 0.00 Gibbs (positive),7,seconds,0.14715075001004152
+ising,zero 0.00 Gibbs (positive),7,proposals,0
+ising,zero 0.00 Gibbs (positive),7,accepted,0
+ising,zero 0.00 Gibbs (positive),7,acceptance,
+ising,zero 0.00 Gibbs (positive),7,switches,2397
+ising,zero 0.00 Gibbs (positive),7,rhat,1.0013646422341709
+ising,zero 0.00 Gibbs (positive),7,ess,4706.004645995982
+ising,zero 0.00 Gibbs (positive),7,agreement_rhat,0.9996598476938785
+ising,zero 0.00 Gibbs (positive),7,agreement_ess,4718.9035314936855
+ising,zero 0.00 Gibbs (positive),7,mean_positive,0.5004398148148148
+ising,zero 0.00 Gibbs (positive),7,mae,0.005208333333333333
+ising,zero 0.00 Gibbs (positive),7,max_error,0.010208333333333375
+ising,zero 0.00 Gibbs (positive),7,agreement,0.49609375
+ising,zero 0.00 Gibbs (positive),7,agreement_error,0.00390625
+ising,zero 0.00 Gibbs (positive),7,mean_magnetization,0.0008796296296296191
+ising,zero 0.00 Gibbs (positive),7,magnetization_tv,0.01630208333333335
+ising,zero 0.00 Flip (positive),7,seconds,0.15020679199369624
+ising,zero 0.00 Flip (positive),7,proposals,580
+ising,zero 0.00 Flip (positive),7,accepted,580
+ising,zero 0.00 Flip (positive),7,acceptance,1.0
+ising,zero 0.00 Flip (positive),7,switches,2375
+ising,zero 0.00 Flip (positive),7,rhat,1.001174521637511
+ising,zero 0.00 Flip (positive),7,ess,4486.251055259335
+ising,zero 0.00 Flip (positive),7,agreement_rhat,0.9996598476938785
+ising,zero 0.00 Flip (positive),7,agreement_ess,4718.9035314936855
+ising,zero 0.00 Flip (positive),7,mean_positive,0.5027777777777778
+ising,zero 0.00 Flip (positive),7,mae,0.005972222222222212
+ising,zero 0.00 Flip (positive),7,max_error,0.010208333333333375
+ising,zero 0.00 Flip (positive),7,agreement,0.49609375
+ising,zero 0.00 Flip (positive),7,agreement_error,0.00390625
+ising,zero 0.00 Flip (positive),7,mean_magnetization,0.005555555555555536
+ising,zero 0.00 Flip (positive),7,magnetization_tv,0.018802083333333344
+ising,zero 0.00 Gibbs (dispersed),7,seconds,0.14870241700555198
+ising,zero 0.00 Gibbs (dispersed),7,proposals,0
+ising,zero 0.00 Gibbs (dispersed),7,accepted,0
+ising,zero 0.00 Gibbs (dispersed),7,acceptance,
+ising,zero 0.00 Gibbs (dispersed),7,switches,2397
+ising,zero 0.00 Gibbs (dispersed),7,rhat,1.0013646422341709
+ising,zero 0.00 Gibbs (dispersed),7,ess,4706.004645995982
+ising,zero 0.00 Gibbs (dispersed),7,agreement_rhat,0.9996598476938785
+ising,zero 0.00 Gibbs (dispersed),7,agreement_ess,4718.9035314936855
+ising,zero 0.00 Gibbs (dispersed),7,mean_positive,0.5004398148148148
+ising,zero 0.00 Gibbs (dispersed),7,mae,0.005208333333333333
+ising,zero 0.00 Gibbs (dispersed),7,max_error,0.010208333333333375
+ising,zero 0.00 Gibbs (dispersed),7,agreement,0.49609375
+ising,zero 0.00 Gibbs (dispersed),7,agreement_error,0.00390625
+ising,zero 0.00 Gibbs (dispersed),7,mean_magnetization,0.0008796296296296191
+ising,zero 0.00 Gibbs (dispersed),7,magnetization_tv,0.01630208333333335
+ising,zero 0.00 Flip (dispersed),7,seconds,0.1522214580036234
+ising,zero 0.00 Flip (dispersed),7,proposals,580
+ising,zero 0.00 Flip (dispersed),7,accepted,580
+ising,zero 0.00 Flip (dispersed),7,acceptance,1.0
+ising,zero 0.00 Flip (dispersed),7,switches,2375
+ising,zero 0.00 Flip (dispersed),7,rhat,1.001174521637511
+ising,zero 0.00 Flip (dispersed),7,ess,4486.251055259335
+ising,zero 0.00 Flip (dispersed),7,agreement_rhat,0.9996598476938785
+ising,zero 0.00 Flip (dispersed),7,agreement_ess,4718.9035314936855
+ising,zero 0.00 Flip (dispersed),7,mean_positive,0.5027777777777778
+ising,zero 0.00 Flip (dispersed),7,mae,0.005972222222222212
+ising,zero 0.00 Flip (dispersed),7,max_error,0.010208333333333375
+ising,zero 0.00 Flip (dispersed),7,agreement,0.49609375
+ising,zero 0.00 Flip (dispersed),7,agreement_error,0.00390625
+ising,zero 0.00 Flip (dispersed),7,mean_magnetization,0.005555555555555536
+ising,zero 0.00 Flip (dispersed),7,magnetization_tv,0.018802083333333344
+ising,zero 0.00 Gibbs (positive),19,seconds,0.14711020802496932
+ising,zero 0.00 Gibbs (positive),19,proposals,0
+ising,zero 0.00 Gibbs (positive),19,accepted,0
+ising,zero 0.00 Gibbs (positive),19,acceptance,
+ising,zero 0.00 Gibbs (positive),19,switches,2450
+ising,zero 0.00 Gibbs (positive),19,rhat,0.9997913262508131
+ising,zero 0.00 Gibbs (positive),19,ess,4800.0
+ising,zero 0.00 Gibbs (positive),19,agreement_rhat,0.9996659507771561
+ising,zero 0.00 Gibbs (positive),19,agreement_ess,4800.0
+ising,zero 0.00 Gibbs (positive),19,mean_positive,0.4994675925925926
+ising,zero 0.00 Gibbs (positive),19,mae,0.0058101851851851865
+ising,zero 0.00 Gibbs (positive),19,max_error,0.01729166666666665
+ising,zero 0.00 Gibbs (positive),19,agreement,0.501875
+ising,zero 0.00 Gibbs (positive),19,agreement_error,0.00187499999999996
+ising,zero 0.00 Gibbs (positive),19,mean_magnetization,-0.0010648148148147962
+ising,zero 0.00 Gibbs (positive),19,magnetization_tv,0.016041666666666638
+ising,zero 0.00 Flip (positive),19,seconds,0.15015845900052227
+ising,zero 0.00 Flip (positive),19,proposals,603
+ising,zero 0.00 Flip (positive),19,accepted,603
+ising,zero 0.00 Flip (positive),19,acceptance,1.0
+ising,zero 0.00 Flip (positive),19,switches,2468
+ising,zero 0.00 Flip (positive),19,rhat,0.9998099297564829
+ising,zero 0.00 Flip (positive),19,ess,4800.0
+ising,zero 0.00 Flip (positive),19,agreement_rhat,0.9996659507771561
+ising,zero 0.00 Flip (positive),19,agreement_ess,4800.0
+ising,zero 0.00 Flip (positive),19,mean_positive,0.5001157407407407
+ising,zero 0.00 Flip (positive),19,mae,0.004745370370370378
+ising,zero 0.00 Flip (positive),19,max_error,0.013124999999999998
+ising,zero 0.00 Flip (positive),19,agreement,0.501875
+ising,zero 0.00 Flip (positive),19,agreement_error,0.00187499999999996
+ising,zero 0.00 Flip (positive),19,mean_magnetization,0.00023148148148144365
+ising,zero 0.00 Flip (positive),19,magnetization_tv,0.011666666666666685
+ising,zero 0.00 Gibbs (dispersed),19,seconds,0.14885766597581096
+ising,zero 0.00 Gibbs (dispersed),19,proposals,0
+ising,zero 0.00 Gibbs (dispersed),19,accepted,0
+ising,zero 0.00 Gibbs (dispersed),19,acceptance,
+ising,zero 0.00 Gibbs (dispersed),19,switches,2450
+ising,zero 0.00 Gibbs (dispersed),19,rhat,0.9997913262508131
+ising,zero 0.00 Gibbs (dispersed),19,ess,4800.0
+ising,zero 0.00 Gibbs (dispersed),19,agreement_rhat,0.9996659507771561
+ising,zero 0.00 Gibbs (dispersed),19,agreement_ess,4800.0
+ising,zero 0.00 Gibbs (dispersed),19,mean_positive,0.4994675925925926
+ising,zero 0.00 Gibbs (dispersed),19,mae,0.0058101851851851865
+ising,zero 0.00 Gibbs (dispersed),19,max_error,0.01729166666666665
+ising,zero 0.00 Gibbs (dispersed),19,agreement,0.501875
+ising,zero 0.00 Gibbs (dispersed),19,agreement_error,0.00187499999999996
+ising,zero 0.00 Gibbs (dispersed),19,mean_magnetization,-0.0010648148148147962
+ising,zero 0.00 Gibbs (dispersed),19,magnetization_tv,0.016041666666666638
+ising,zero 0.00 Flip (dispersed),19,seconds,0.1523134589951951
+ising,zero 0.00 Flip (dispersed),19,proposals,603
+ising,zero 0.00 Flip (dispersed),19,accepted,603
+ising,zero 0.00 Flip (dispersed),19,acceptance,1.0
+ising,zero 0.00 Flip (dispersed),19,switches,2468
+ising,zero 0.00 Flip (dispersed),19,rhat,0.9998099297564829
+ising,zero 0.00 Flip (dispersed),19,ess,4800.0
+ising,zero 0.00 Flip (dispersed),19,agreement_rhat,0.9996659507771561
+ising,zero 0.00 Flip (dispersed),19,agreement_ess,4800.0
+ising,zero 0.00 Flip (dispersed),19,mean_positive,0.5001157407407407
+ising,zero 0.00 Flip (dispersed),19,mae,0.004745370370370378
+ising,zero 0.00 Flip (dispersed),19,max_error,0.013124999999999998
+ising,zero 0.00 Flip (dispersed),19,agreement,0.501875
+ising,zero 0.00 Flip (dispersed),19,agreement_error,0.00187499999999996
+ising,zero 0.00 Flip (dispersed),19,mean_magnetization,0.00023148148148144365
+ising,zero 0.00 Flip (dispersed),19,magnetization_tv,0.011666666666666685
+ising,zero 0.00 Gibbs (positive),41,seconds,0.1476980829902459
+ising,zero 0.00 Gibbs (positive),41,proposals,0
+ising,zero 0.00 Gibbs (positive),41,accepted,0
+ising,zero 0.00 Gibbs (positive),41,acceptance,
+ising,zero 0.00 Gibbs (positive),41,switches,2425
+ising,zero 0.00 Gibbs (positive),41,rhat,0.9999453348412211
+ising,zero 0.00 Gibbs (positive),41,ess,4589.39240763768
+ising,zero 0.00 Gibbs (positive),41,agreement_rhat,0.999798719132203
+ising,zero 0.00 Gibbs (positive),41,agreement_ess,4766.266653209916
+ising,zero 0.00 Gibbs (positive),41,mean_positive,0.4986111111111111
+ising,zero 0.00 Gibbs (positive),41,mae,0.005509259259259257
+ising,zero 0.00 Gibbs (positive),41,max_error,0.011041666666666672
+ising,zero 0.00 Gibbs (positive),41,agreement,0.49888888888888894
+ising,zero 0.00 Gibbs (positive),41,agreement_error,0.0011111111111110628
+ising,zero 0.00 Gibbs (positive),41,mean_magnetization,-0.002777777777777768
+ising,zero 0.00 Gibbs (positive),41,magnetization_tv,0.015416666666666684
+ising,zero 0.00 Flip (positive),41,seconds,0.15083770800265484
+ising,zero 0.00 Flip (positive),41,proposals,563
+ising,zero 0.00 Flip (positive),41,accepted,563
+ising,zero 0.00 Flip (positive),41,acceptance,1.0
+ising,zero 0.00 Flip (positive),41,switches,2409
+ising,zero 0.00 Flip (positive),41,rhat,0.9998731355896694
+ising,zero 0.00 Flip (positive),41,ess,4643.192548229255
+ising,zero 0.00 Flip (positive),41,agreement_rhat,0.999798719132203
+ising,zero 0.00 Flip (positive),41,agreement_ess,4766.266653209916
+ising,zero 0.00 Flip (positive),41,mean_positive,0.4975
+ising,zero 0.00 Flip (positive),41,mae,0.00828703703703703
+ising,zero 0.00 Flip (positive),41,max_error,0.015208333333333324
+ising,zero 0.00 Flip (positive),41,agreement,0.49888888888888894
+ising,zero 0.00 Flip (positive),41,agreement_error,0.0011111111111110628
+ising,zero 0.00 Flip (positive),41,mean_magnetization,-0.0050000000000000044
+ising,zero 0.00 Flip (positive),41,magnetization_tv,0.01377604166666668
+ising,zero 0.00 Gibbs (dispersed),41,seconds,0.1506265829957556
+ising,zero 0.00 Gibbs (dispersed),41,proposals,0
+ising,zero 0.00 Gibbs (dispersed),41,accepted,0
+ising,zero 0.00 Gibbs (dispersed),41,acceptance,
+ising,zero 0.00 Gibbs (dispersed),41,switches,2425
+ising,zero 0.00 Gibbs (dispersed),41,rhat,0.9999453348412211
+ising,zero 0.00 Gibbs (dispersed),41,ess,4589.39240763768
+ising,zero 0.00 Gibbs (dispersed),41,agreement_rhat,0.999798719132203
+ising,zero 0.00 Gibbs (dispersed),41,agreement_ess,4766.266653209916
+ising,zero 0.00 Gibbs (dispersed),41,mean_positive,0.4986111111111111
+ising,zero 0.00 Gibbs (dispersed),41,mae,0.005509259259259257
+ising,zero 0.00 Gibbs (dispersed),41,max_error,0.011041666666666672
+ising,zero 0.00 Gibbs (dispersed),41,agreement,0.49888888888888894
+ising,zero 0.00 Gibbs (dispersed),41,agreement_error,0.0011111111111110628
+ising,zero 0.00 Gibbs (dispersed),41,mean_magnetization,-0.002777777777777768
+ising,zero 0.00 Gibbs (dispersed),41,magnetization_tv,0.015416666666666684
+ising,zero 0.00 Flip (dispersed),41,seconds,0.15464024999528192
+ising,zero 0.00 Flip (dispersed),41,proposals,563
+ising,zero 0.00 Flip (dispersed),41,accepted,563
+ising,zero 0.00 Flip (dispersed),41,acceptance,1.0
+ising,zero 0.00 Flip (dispersed),41,switches,2409
+ising,zero 0.00 Flip (dispersed),41,rhat,0.9998731355896694
+ising,zero 0.00 Flip (dispersed),41,ess,4643.192548229255
+ising,zero 0.00 Flip (dispersed),41,agreement_rhat,0.999798719132203
+ising,zero 0.00 Flip (dispersed),41,agreement_ess,4766.266653209916
+ising,zero 0.00 Flip (dispersed),41,mean_positive,0.4975
+ising,zero 0.00 Flip (dispersed),41,mae,0.00828703703703703
+ising,zero 0.00 Flip (dispersed),41,max_error,0.015208333333333324
+ising,zero 0.00 Flip (dispersed),41,agreement,0.49888888888888894
+ising,zero 0.00 Flip (dispersed),41,agreement_error,0.0011111111111110628
+ising,zero 0.00 Flip (dispersed),41,mean_magnetization,-0.0050000000000000044
+ising,zero 0.00 Flip (dispersed),41,magnetization_tv,0.01377604166666668
+ising,original 0.00 Exact,,log_z,7.132987399750818
+ising,original 0.00 Exact,,mean_positive,0.4997077386020601
+ising,original 0.00 Exact,,mae,0.0
+ising,original 0.00 Exact,,max_error,0.0
+ising,original 0.00 Exact,,agreement,0.49028004670402014
+ising,original 0.00 Exact,,agreement_error,0.0
+ising,original 0.00 Exact,,mean_magnetization,-0.0005845227958798382
+ising,original 0.00 Exact,,magnetization_tv,0.0
+ising,original 0.00 BP,,converged,1
+ising,original 0.00 BP,,iterations,1
+ising,original 0.00 BP,,residual,0.0
+ising,original 0.00 BP,,mean_positive,0.4997077386020599
+ising,original 0.00 BP,,mae,1.6653345369377348e-16
+ising,original 0.00 BP,,max_error,5.551115123125783e-16
+ising,original 0.00 BP,,agreement,
+ising,original 0.00 BP,,agreement_error,
+ising,original 0.00 BP,,mean_magnetization,-0.0005845227958801713
+ising,original 0.00 BP,,magnetization_tv,
+ising,original 0.00 MF (-0.9),,iterations,2
+ising,original 0.00 MF (-0.9),,converged,1
+ising,original 0.00 MF (-0.9),,max_change,0.0
+ising,original 0.00 MF (-0.9),,elbo,7.132987399750818
+ising,original 0.00 MF (-0.9),,reverse_kl,0.0
+ising,original 0.00 MF (-0.9),,mean_positive,0.4997077386020599
+ising,original 0.00 MF (-0.9),,mae,1.6653345369377348e-16
+ising,original 0.00 MF (-0.9),,max_error,6.661338147750939e-16
+ising,original 0.00 MF (-0.9),,agreement,0.49028004670402
+ising,original 0.00 MF (-0.9),,agreement_error,1.6653345369377348e-16
+ising,original 0.00 MF (-0.9),,mean_magnetization,-0.0005845227958801713
+ising,original 0.00 MF (-0.9),,magnetization_tv,6.797947621484113e-17
+ising,original 0.00 MF (0.0),,iterations,2
+ising,original 0.00 MF (0.0),,converged,1
+ising,original 0.00 MF (0.0),,max_change,0.0
+ising,original 0.00 MF (0.0),,elbo,7.132987399750818
+ising,original 0.00 MF (0.0),,reverse_kl,0.0
+ising,original 0.00 MF (0.0),,mean_positive,0.4997077386020599
+ising,original 0.00 MF (0.0),,mae,1.6653345369377348e-16
+ising,original 0.00 MF (0.0),,max_error,6.661338147750939e-16
+ising,original 0.00 MF (0.0),,agreement,0.49028004670402
+ising,original 0.00 MF (0.0),,agreement_error,1.6653345369377348e-16
+ising,original 0.00 MF (0.0),,mean_magnetization,-0.0005845227958801713
+ising,original 0.00 MF (0.0),,magnetization_tv,6.797947621484113e-17
+ising,original 0.00 MF (0.9),,iterations,2
+ising,original 0.00 MF (0.9),,converged,1
+ising,original 0.00 MF (0.9),,max_change,0.0
+ising,original 0.00 MF (0.9),,elbo,7.132987399750818
+ising,original 0.00 MF (0.9),,reverse_kl,0.0
+ising,original 0.00 MF (0.9),,mean_positive,0.4997077386020599
+ising,original 0.00 MF (0.9),,mae,1.6653345369377348e-16
+ising,original 0.00 MF (0.9),,max_error,6.661338147750939e-16
+ising,original 0.00 MF (0.9),,agreement,0.49028004670402
+ising,original 0.00 MF (0.9),,agreement_error,1.6653345369377348e-16
+ising,original 0.00 MF (0.9),,mean_magnetization,-0.0005845227958801713
+ising,original 0.00 MF (0.9),,magnetization_tv,6.797947621484113e-17
+ising,original 0.00 Gibbs (positive),7,seconds,0.14800429201568477
+ising,original 0.00 Gibbs (positive),7,proposals,0
+ising,original 0.00 Gibbs (positive),7,accepted,0
+ising,original 0.00 Gibbs (positive),7,acceptance,
+ising,original 0.00 Gibbs (positive),7,switches,2383
+ising,original 0.00 Gibbs (positive),7,rhat,1.0010041119898319
+ising,original 0.00 Gibbs (positive),7,ess,4530.672258065555
+ising,original 0.00 Gibbs (positive),7,agreement_rhat,0.9998702648669162
+ising,original 0.00 Gibbs (positive),7,agreement_ess,4693.103637896169
+ising,original 0.00 Gibbs (positive),7,mean_positive,0.5008796296296296
+ising,original 0.00 Gibbs (positive),7,mae,0.005810054277732614
+ising,original 0.00 Gibbs (positive),7,max_error,0.012015816521674494
+ising,original 0.00 Gibbs (positive),7,agreement,0.4871875
+ising,original 0.00 Gibbs (positive),7,agreement_error,0.0030925467040201493
+ising,original 0.00 Gibbs (positive),7,mean_magnetization,0.0017592592592592382
+ising,original 0.00 Gibbs (positive),7,magnetization_tv,0.018029185488261497
+ising,original 0.00 Flip (positive),7,seconds,0.15252520897774957
+ising,original 0.00 Flip (positive),7,proposals,580
+ising,original 0.00 Flip (positive),7,accepted,88
+ising,original 0.00 Flip (positive),7,acceptance,0.15172413793103448
+ising,original 0.00 Flip (positive),7,switches,2381
+ising,original 0.00 Flip (positive),7,rhat,1.0008882094153535
+ising,original 0.00 Flip (positive),7,ess,4611.507016708827
+ising,original 0.00 Flip (positive),7,agreement_rhat,0.9998702648669162
+ising,original 0.00 Flip (positive),7,agreement_ess,4693.103637896169
+ising,original 0.00 Flip (positive),7,mean_positive,0.5015046296296296
+ising,original 0.00 Flip (positive),7,mae,0.006018387611065974
+ising,original 0.00 Flip (positive),7,max_error,0.013057483188341212
+ising,original 0.00 Flip (positive),7,agreement,0.4871875
+ising,original 0.00 Flip (positive),7,agreement_error,0.0030925467040201493
+ising,original 0.00 Flip (positive),7,mean_magnetization,0.0030092592592592116
+ising,original 0.00 Flip (positive),7,magnetization_tv,0.019487518821594833
+ising,original 0.00 Gibbs (dispersed),7,seconds,0.14747016699402593
+ising,original 0.00 Gibbs (dispersed),7,proposals,0
+ising,original 0.00 Gibbs (dispersed),7,accepted,0
+ising,original 0.00 Gibbs (dispersed),7,acceptance,
+ising,original 0.00 Gibbs (dispersed),7,switches,2383
+ising,original 0.00 Gibbs (dispersed),7,rhat,1.0010041119898319
+ising,original 0.00 Gibbs (dispersed),7,ess,4530.672258065555
+ising,original 0.00 Gibbs (dispersed),7,agreement_rhat,0.9998702648669162
+ising,original 0.00 Gibbs (dispersed),7,agreement_ess,4693.103637896169
+ising,original 0.00 Gibbs (dispersed),7,mean_positive,0.5008796296296296
+ising,original 0.00 Gibbs (dispersed),7,mae,0.005810054277732614
+ising,original 0.00 Gibbs (dispersed),7,max_error,0.012015816521674494
+ising,original 0.00 Gibbs (dispersed),7,agreement,0.4871875
+ising,original 0.00 Gibbs (dispersed),7,agreement_error,0.0030925467040201493
+ising,original 0.00 Gibbs (dispersed),7,mean_magnetization,0.0017592592592592382
+ising,original 0.00 Gibbs (dispersed),7,magnetization_tv,0.018029185488261497
+ising,original 0.00 Flip (dispersed),7,seconds,0.1514211249887012
+ising,original 0.00 Flip (dispersed),7,proposals,580
+ising,original 0.00 Flip (dispersed),7,accepted,88
+ising,original 0.00 Flip (dispersed),7,acceptance,0.15172413793103448
+ising,original 0.00 Flip (dispersed),7,switches,2381
+ising,original 0.00 Flip (dispersed),7,rhat,1.0008882094153535
+ising,original 0.00 Flip (dispersed),7,ess,4611.507016708827
+ising,original 0.00 Flip (dispersed),7,agreement_rhat,0.9998702648669162
+ising,original 0.00 Flip (dispersed),7,agreement_ess,4693.103637896169
+ising,original 0.00 Flip (dispersed),7,mean_positive,0.5015046296296296
+ising,original 0.00 Flip (dispersed),7,mae,0.006018387611065974
+ising,original 0.00 Flip (dispersed),7,max_error,0.013057483188341212
+ising,original 0.00 Flip (dispersed),7,agreement,0.4871875
+ising,original 0.00 Flip (dispersed),7,agreement_error,0.0030925467040201493
+ising,original 0.00 Flip (dispersed),7,mean_magnetization,0.0030092592592592116
+ising,original 0.00 Flip (dispersed),7,magnetization_tv,0.019487518821594833
+ising,original 0.00 Gibbs (positive),19,seconds,0.1487642499851063
+ising,original 0.00 Gibbs (positive),19,proposals,0
+ising,original 0.00 Gibbs (positive),19,accepted,0
+ising,original 0.00 Gibbs (positive),19,acceptance,
+ising,original 0.00 Gibbs (positive),19,switches,2397
+ising,original 0.00 Gibbs (positive),19,rhat,1.0001010535673638
+ising,original 0.00 Gibbs (positive),19,ess,4800.0
+ising,original 0.00 Gibbs (positive),19,agreement_rhat,0.9994618236096939
+ising,original 0.00 Gibbs (positive),19,agreement_ess,4687.549951956798
+ising,original 0.00 Gibbs (positive),19,mean_positive,0.49840277777777775
+ising,original 0.00 Gibbs (positive),19,mae,0.005956482603145781
+ising,original 0.00 Gibbs (positive),19,max_error,0.020187520812273485
+ising,original 0.00 Gibbs (positive),19,agreement,0.4885243055555556
+ising,original 0.00 Gibbs (positive),19,agreement_error,0.0017557411484645513
+ising,original 0.00 Gibbs (positive),19,mean_magnetization,-0.0031944444444444997
+ising,original 0.00 Gibbs (positive),19,magnetization_tv,0.014610320597246972
+ising,original 0.00 Flip (positive),19,seconds,0.14984358299989253
+ising,original 0.00 Flip (positive),19,proposals,603
+ising,original 0.00 Flip (positive),19,accepted,123
+ising,original 0.00 Flip (positive),19,acceptance,0.20398009950248755
+ising,original 0.00 Flip (positive),19,switches,2391
+ising,original 0.00 Flip (positive),19,rhat,1.0000052625211466
+ising,original 0.00 Flip (positive),19,ess,4800.0
+ising,original 0.00 Flip (positive),19,agreement_rhat,0.9994618236096939
+ising,original 0.00 Flip (positive),19,agreement_ess,4687.549951956798
+ising,original 0.00 Flip (positive),19,mean_positive,0.49893518518518515
+ising,original 0.00 Flip (positive),19,mae,0.0057944455661087645
+ising,original 0.00 Flip (positive),19,max_error,0.02081252081227347
+ising,original 0.00 Flip (positive),19,agreement,0.4885243055555556
+ising,original 0.00 Flip (positive),19,agreement_error,0.0017557411484645513
+ising,original 0.00 Flip (positive),19,mean_magnetization,-0.0021296296296297035
+ising,original 0.00 Flip (positive),19,magnetization_tv,0.015075457207502557
+ising,original 0.00 Gibbs (dispersed),19,seconds,0.14801204099785537
+ising,original 0.00 Gibbs (dispersed),19,proposals,0
+ising,original 0.00 Gibbs (dispersed),19,accepted,0
+ising,original 0.00 Gibbs (dispersed),19,acceptance,
+ising,original 0.00 Gibbs (dispersed),19,switches,2397
+ising,original 0.00 Gibbs (dispersed),19,rhat,1.0001010535673638
+ising,original 0.00 Gibbs (dispersed),19,ess,4800.0
+ising,original 0.00 Gibbs (dispersed),19,agreement_rhat,0.9994618236096939
+ising,original 0.00 Gibbs (dispersed),19,agreement_ess,4687.549951956798
+ising,original 0.00 Gibbs (dispersed),19,mean_positive,0.49840277777777775
+ising,original 0.00 Gibbs (dispersed),19,mae,0.005956482603145781
+ising,original 0.00 Gibbs (dispersed),19,max_error,0.020187520812273485
+ising,original 0.00 Gibbs (dispersed),19,agreement,0.4885243055555556
+ising,original 0.00 Gibbs (dispersed),19,agreement_error,0.0017557411484645513
+ising,original 0.00 Gibbs (dispersed),19,mean_magnetization,-0.0031944444444444997
+ising,original 0.00 Gibbs (dispersed),19,magnetization_tv,0.014610320597246972
+ising,original 0.00 Flip (dispersed),19,seconds,0.15055120899342
+ising,original 0.00 Flip (dispersed),19,proposals,603
+ising,original 0.00 Flip (dispersed),19,accepted,123
+ising,original 0.00 Flip (dispersed),19,acceptance,0.20398009950248755
+ising,original 0.00 Flip (dispersed),19,switches,2391
+ising,original 0.00 Flip (dispersed),19,rhat,1.0000052625211466
+ising,original 0.00 Flip (dispersed),19,ess,4800.0
+ising,original 0.00 Flip (dispersed),19,agreement_rhat,0.9994618236096939
+ising,original 0.00 Flip (dispersed),19,agreement_ess,4687.549951956798
+ising,original 0.00 Flip (dispersed),19,mean_positive,0.49893518518518515
+ising,original 0.00 Flip (dispersed),19,mae,0.0057944455661087645
+ising,original 0.00 Flip (dispersed),19,max_error,0.02081252081227347
+ising,original 0.00 Flip (dispersed),19,agreement,0.4885243055555556
+ising,original 0.00 Flip (dispersed),19,agreement_error,0.0017557411484645513
+ising,original 0.00 Flip (dispersed),19,mean_magnetization,-0.0021296296296297035
+ising,original 0.00 Flip (dispersed),19,magnetization_tv,0.015075457207502557
+ising,original 0.00 Gibbs (positive),41,seconds,0.14710562501568347
+ising,original 0.00 Gibbs (positive),41,proposals,0
+ising,original 0.00 Gibbs (positive),41,accepted,0
+ising,original 0.00 Gibbs (positive),41,acceptance,
+ising,original 0.00 Gibbs (positive),41,switches,2441
+ising,original 0.00 Gibbs (positive),41,rhat,0.999784164357463
+ising,original 0.00 Gibbs (positive),41,ess,4800.0
+ising,original 0.00 Gibbs (positive),41,agreement_rhat,0.9998272076031439
+ising,original 0.00 Gibbs (positive),41,agreement_ess,4774.306382543671
+ising,original 0.00 Gibbs (positive),41,mean_positive,0.5005555555555555
+ising,original 0.00 Gibbs (positive),41,mae,0.0032174616851400576
+ising,original 0.00 Gibbs (positive),41,max_error,0.005458997312478009
+ising,original 0.00 Gibbs (positive),41,agreement,0.48717013888888894
+ising,original 0.00 Gibbs (positive),41,agreement_error,0.0031099078151312076
+ising,original 0.00 Gibbs (positive),41,mean_magnetization,0.0011111111111110628
+ising,original 0.00 Gibbs (positive),41,magnetization_tv,0.005625239428546877
+ising,original 0.00 Flip (positive),41,seconds,0.15147420900757425
+ising,original 0.00 Flip (positive),41,proposals,563
+ising,original 0.00 Flip (positive),41,accepted,97
+ising,original 0.00 Flip (positive),41,acceptance,0.17229129662522202
+ising,original 0.00 Flip (positive),41,switches,2433
+ising,original 0.00 Flip (positive),41,rhat,0.9995273209651964
+ising,original 0.00 Flip (positive),41,ess,4800.0
+ising,original 0.00 Flip (positive),41,agreement_rhat,0.9998272076031439
+ising,original 0.00 Flip (positive),41,agreement_ess,4774.306382543671
+ising,original 0.00 Flip (positive),41,mean_positive,0.5007407407407408
+ising,original 0.00 Flip (positive),41,mae,0.002889635796032868
+ising,original 0.00 Flip (positive),41,max_error,0.007849149855007842
+ising,original 0.00 Flip (positive),41,agreement,0.48717013888888894
+ising,original 0.00 Flip (positive),41,agreement_error,0.0031099078151312076
+ising,original 0.00 Flip (positive),41,mean_magnetization,0.001481481481481639
+ising,original 0.00 Flip (positive),41,magnetization_tv,0.005529338625075408
+ising,original 0.00 Gibbs (dispersed),41,seconds,0.14720445801503956
+ising,original 0.00 Gibbs (dispersed),41,proposals,0
+ising,original 0.00 Gibbs (dispersed),41,accepted,0
+ising,original 0.00 Gibbs (dispersed),41,acceptance,
+ising,original 0.00 Gibbs (dispersed),41,switches,2441
+ising,original 0.00 Gibbs (dispersed),41,rhat,0.999784164357463
+ising,original 0.00 Gibbs (dispersed),41,ess,4800.0
+ising,original 0.00 Gibbs (dispersed),41,agreement_rhat,0.9998272076031439
+ising,original 0.00 Gibbs (dispersed),41,agreement_ess,4774.306382543671
+ising,original 0.00 Gibbs (dispersed),41,mean_positive,0.5005555555555555
+ising,original 0.00 Gibbs (dispersed),41,mae,0.0032174616851400576
+ising,original 0.00 Gibbs (dispersed),41,max_error,0.005458997312478009
+ising,original 0.00 Gibbs (dispersed),41,agreement,0.48717013888888894
+ising,original 0.00 Gibbs (dispersed),41,agreement_error,0.0031099078151312076
+ising,original 0.00 Gibbs (dispersed),41,mean_magnetization,0.0011111111111110628
+ising,original 0.00 Gibbs (dispersed),41,magnetization_tv,0.005625239428546877
+ising,original 0.00 Flip (dispersed),41,seconds,0.14982550000422634
+ising,original 0.00 Flip (dispersed),41,proposals,563
+ising,original 0.00 Flip (dispersed),41,accepted,97
+ising,original 0.00 Flip (dispersed),41,acceptance,0.17229129662522202
+ising,original 0.00 Flip (dispersed),41,switches,2433
+ising,original 0.00 Flip (dispersed),41,rhat,0.9995273209651964
+ising,original 0.00 Flip (dispersed),41,ess,4800.0
+ising,original 0.00 Flip (dispersed),41,agreement_rhat,0.9998272076031439
+ising,original 0.00 Flip (dispersed),41,agreement_ess,4774.306382543671
+ising,original 0.00 Flip (dispersed),41,mean_positive,0.5007407407407408
+ising,original 0.00 Flip (dispersed),41,mae,0.002889635796032868
+ising,original 0.00 Flip (dispersed),41,max_error,0.007849149855007842
+ising,original 0.00 Flip (dispersed),41,agreement,0.48717013888888894
+ising,original 0.00 Flip (dispersed),41,agreement_error,0.0031099078151312076
+ising,original 0.00 Flip (dispersed),41,mean_magnetization,0.001481481481481639
+ising,original 0.00 Flip (dispersed),41,magnetization_tv,0.005529338625075408
+ising,zero 0.25 Exact,,log_z,6.624712558924656
+ising,zero 0.25 Exact,,mean_positive,0.5000000000000008
+ising,zero 0.25 Exact,,mae,0.0
+ising,zero 0.25 Exact,,max_error,0.0
+ising,zero 0.25 Exact,,agreement,0.6324570615563885
+ising,zero 0.25 Exact,,agreement_error,0.0
+ising,zero 0.25 Exact,,mean_magnetization,1.5543122344752192e-15
+ising,zero 0.25 Exact,,magnetization_tv,0.0
+ising,zero 0.25 BP,,converged,1
+ising,zero 0.25 BP,,iterations,1
+ising,zero 0.25 BP,,residual,0.0
+ising,zero 0.25 BP,,mean_positive,0.5
+ising,zero 0.25 BP,,mae,8.511709855459534e-16
+ising,zero 0.25 BP,,max_error,9.992007221626409e-16
+ising,zero 0.25 BP,,agreement,
+ising,zero 0.25 BP,,agreement_error,
+ising,zero 0.25 BP,,mean_magnetization,0.0
+ising,zero 0.25 BP,,magnetization_tv,
+ising,zero 0.25 MF (-0.9),,iterations,34
+ising,zero 0.25 MF (-0.9),,converged,1
+ising,zero 0.25 MF (-0.9),,max_change,7.984787735396342e-11
+ising,zero 0.25 MF (-0.9),,elbo,6.238324625039508
+ising,zero 0.25 MF (-0.9),,reverse_kl,0.3863879338851479
+ising,zero 0.25 MF (-0.9),,mean_positive,0.499999999972275
+ising,zero 0.25 MF (-0.9),,mae,2.7725815470663266e-11
+ising,zero 0.25 MF (-0.9),,max_error,3.9924730188545254e-11
+ising,zero 0.25 MF (-0.9),,agreement,0.5
+ising,zero 0.25 MF (-0.9),,agreement_error,0.13245706155638848
+ising,zero 0.25 MF (-0.9),,mean_magnetization,-5.544997794260098e-11
+ising,zero 0.25 MF (-0.9),,magnetization_tv,0.22439256339228442
+ising,zero 0.25 MF (0.0),,iterations,1
+ising,zero 0.25 MF (0.0),,converged,1
+ising,zero 0.25 MF (0.0),,max_change,0.0
+ising,zero 0.25 MF (0.0),,elbo,6.238324625039508
+ising,zero 0.25 MF (0.0),,reverse_kl,0.3863879338851479
+ising,zero 0.25 MF (0.0),,mean_positive,0.5
+ising,zero 0.25 MF (0.0),,mae,8.511709855459534e-16
+ising,zero 0.25 MF (0.0),,max_error,9.992007221626409e-16
+ising,zero 0.25 MF (0.0),,agreement,0.5
+ising,zero 0.25 MF (0.0),,agreement_error,0.13245706155638848
+ising,zero 0.25 MF (0.0),,mean_magnetization,0.0
+ising,zero 0.25 MF (0.0),,magnetization_tv,0.22439256339228447
+ising,zero 0.25 MF (0.9),,iterations,34
+ising,zero 0.25 MF (0.9),,converged,1
+ising,zero 0.25 MF (0.9),,max_change,7.984787735396342e-11
+ising,zero 0.25 MF (0.9),,elbo,6.238324625039508
+ising,zero 0.25 MF (0.9),,reverse_kl,0.3863879338851479
+ising,zero 0.25 MF (0.9),,mean_positive,0.5000000000277249
+ising,zero 0.25 MF (0.9),,mae,2.7724094624975097e-11
+ising,zero 0.25 MF (0.9),,max_error,3.992328689861324e-11
+ising,zero 0.25 MF (0.9),,agreement,0.5
+ising,zero 0.25 MF (0.9),,agreement_error,0.13245706155638848
+ising,zero 0.25 MF (0.9),,mean_magnetization,5.544986692029852e-11
+ising,zero 0.25 MF (0.9),,magnetization_tv,0.22439256339228433
+ising,zero 0.25 Gibbs (positive),7,seconds,0.1475013330054935
+ising,zero 0.25 Gibbs (positive),7,proposals,0
+ising,zero 0.25 Gibbs (positive),7,accepted,0
+ising,zero 0.25 Gibbs (positive),7,acceptance,
+ising,zero 0.25 Gibbs (positive),7,switches,1585
+ising,zero 0.25 Gibbs (positive),7,rhat,1.0030337138336263
+ising,zero 0.25 Gibbs (positive),7,ess,1804.8775364822823
+ising,zero 0.25 Gibbs (positive),7,agreement_rhat,0.9998705563016791
+ising,zero 0.25 Gibbs (positive),7,agreement_ess,3855.8792636015105
+ising,zero 0.25 Gibbs (positive),7,mean_positive,0.5059722222222223
+ising,zero 0.25 Gibbs (positive),7,mae,0.0099074074074071
+ising,zero 0.25 Gibbs (positive),7,max_error,0.02041666666666575
+ising,zero 0.25 Gibbs (positive),7,agreement,0.6302951388888889
+ising,zero 0.25 Gibbs (positive),7,agreement_error,0.002161922667499594
+ising,zero 0.25 Gibbs (positive),7,mean_magnetization,0.011944444444444535
+ising,zero 0.25 Gibbs (positive),7,magnetization_tv,0.018500200772444124
+ising,zero 0.25 Flip (positive),7,seconds,0.15186666697263718
+ising,zero 0.25 Flip (positive),7,proposals,580
+ising,zero 0.25 Flip (positive),7,accepted,580
+ising,zero 0.25 Flip (positive),7,acceptance,1.0
+ising,zero 0.25 Flip (positive),7,switches,1755
+ising,zero 0.25 Flip (positive),7,rhat,1.0015427437483666
+ising,zero 0.25 Flip (positive),7,ess,2256.9373788178996
+ising,zero 0.25 Flip (positive),7,agreement_rhat,1.0005346833651063
+ising,zero 0.25 Flip (positive),7,agreement_ess,3759.0329452706533
+ising,zero 0.25 Flip (positive),7,mean_positive,0.5019675925925926
+ising,zero 0.25 Flip (positive),7,mae,0.005162037037036789
+ising,zero 0.25 Flip (positive),7,max_error,0.007916666666665906
+ising,zero 0.25 Flip (positive),7,agreement,0.63203125
+ising,zero 0.25 Flip (positive),7,agreement_error,0.0004258115563884335
+ising,zero 0.25 Flip (positive),7,mean_magnetization,0.003935185185185208
+ising,zero 0.25 Flip (positive),7,magnetization_tv,0.020761308799126344
+ising,zero 0.25 Gibbs (dispersed),7,seconds,0.148800792027032
+ising,zero 0.25 Gibbs (dispersed),7,proposals,0
+ising,zero 0.25 Gibbs (dispersed),7,accepted,0
+ising,zero 0.25 Gibbs (dispersed),7,acceptance,
+ising,zero 0.25 Gibbs (dispersed),7,switches,1585
+ising,zero 0.25 Gibbs (dispersed),7,rhat,1.0030337138336263
+ising,zero 0.25 Gibbs (dispersed),7,ess,1804.8775364822823
+ising,zero 0.25 Gibbs (dispersed),7,agreement_rhat,0.9998705563016791
+ising,zero 0.25 Gibbs (dispersed),7,agreement_ess,3855.8792636015105
+ising,zero 0.25 Gibbs (dispersed),7,mean_positive,0.5059722222222223
+ising,zero 0.25 Gibbs (dispersed),7,mae,0.0099074074074071
+ising,zero 0.25 Gibbs (dispersed),7,max_error,0.02041666666666575
+ising,zero 0.25 Gibbs (dispersed),7,agreement,0.6302951388888889
+ising,zero 0.25 Gibbs (dispersed),7,agreement_error,0.002161922667499594
+ising,zero 0.25 Gibbs (dispersed),7,mean_magnetization,0.011944444444444535
+ising,zero 0.25 Gibbs (dispersed),7,magnetization_tv,0.018500200772444124
+ising,zero 0.25 Flip (dispersed),7,seconds,0.15130216602119617
+ising,zero 0.25 Flip (dispersed),7,proposals,580
+ising,zero 0.25 Flip (dispersed),7,accepted,580
+ising,zero 0.25 Flip (dispersed),7,acceptance,1.0
+ising,zero 0.25 Flip (dispersed),7,switches,1755
+ising,zero 0.25 Flip (dispersed),7,rhat,1.0015427437483666
+ising,zero 0.25 Flip (dispersed),7,ess,2256.9373788178996
+ising,zero 0.25 Flip (dispersed),7,agreement_rhat,1.0005346833651063
+ising,zero 0.25 Flip (dispersed),7,agreement_ess,3759.0329452706533
+ising,zero 0.25 Flip (dispersed),7,mean_positive,0.5019675925925926
+ising,zero 0.25 Flip (dispersed),7,mae,0.005162037037036789
+ising,zero 0.25 Flip (dispersed),7,max_error,0.007916666666665906
+ising,zero 0.25 Flip (dispersed),7,agreement,0.63203125
+ising,zero 0.25 Flip (dispersed),7,agreement_error,0.0004258115563884335
+ising,zero 0.25 Flip (dispersed),7,mean_magnetization,0.003935185185185208
+ising,zero 0.25 Flip (dispersed),7,magnetization_tv,0.020761308799126344
+ising,zero 0.25 Gibbs (positive),19,seconds,0.14678037498379126
+ising,zero 0.25 Gibbs (positive),19,proposals,0
+ising,zero 0.25 Gibbs (positive),19,accepted,0
+ising,zero 0.25 Gibbs (positive),19,acceptance,
+ising,zero 0.25 Gibbs (positive),19,switches,1635
+ising,zero 0.25 Gibbs (positive),19,rhat,1.0010283406978435
+ising,zero 0.25 Gibbs (positive),19,ess,1744.2275666191174
+ising,zero 0.25 Gibbs (positive),19,agreement_rhat,1.0002065399521296
+ising,zero 0.25 Gibbs (positive),19,agreement_ess,4052.5610033404464
+ising,zero 0.25 Gibbs (positive),19,mean_positive,0.5003703703703705
+ising,zero 0.25 Gibbs (positive),19,mae,0.006527777777777719
+ising,zero 0.25 Gibbs (positive),19,max_error,0.016666666666667662
+ising,zero 0.25 Gibbs (positive),19,agreement,0.6339409722222222
+ising,zero 0.25 Gibbs (positive),19,agreement_error,0.0014839106658337542
+ising,zero 0.25 Gibbs (positive),19,mean_magnetization,0.0007407407407409305
+ising,zero 0.25 Gibbs (positive),19,magnetization_tv,0.009447024534206962
+ising,zero 0.25 Flip (positive),19,seconds,0.15178416602429934
+ising,zero 0.25 Flip (positive),19,proposals,603
+ising,zero 0.25 Flip (positive),19,accepted,603
+ising,zero 0.25 Flip (positive),19,acceptance,1.0
+ising,zero 0.25 Flip (positive),19,switches,1794
+ising,zero 0.25 Flip (positive),19,rhat,1.0001805536376258
+ising,zero 0.25 Flip (positive),19,ess,2317.8714683757407
+ising,zero 0.25 Flip (positive),19,agreement_rhat,1.0001797662194667
+ising,zero 0.25 Flip (positive),19,agreement_ess,3955.3013058785436
+ising,zero 0.25 Flip (positive),19,mean_positive,0.4993981481481482
+ising,zero 0.25 Flip (positive),19,mae,0.005833333333333314
+ising,zero 0.25 Flip (positive),19,max_error,0.018958333333334354
+ising,zero 0.25 Flip (positive),19,agreement,0.6350868055555556
+ising,zero 0.25 Flip (positive),19,agreement_error,0.0026297439991671556
+ising,zero 0.25 Flip (positive),19,mean_magnetization,-0.0012037037037035958
+ising,zero 0.25 Flip (positive),19,magnetization_tv,0.014304479036913165
+ising,zero 0.25 Gibbs (dispersed),19,seconds,0.14742270798888057
+ising,zero 0.25 Gibbs (dispersed),19,proposals,0
+ising,zero 0.25 Gibbs (dispersed),19,accepted,0
+ising,zero 0.25 Gibbs (dispersed),19,acceptance,
+ising,zero 0.25 Gibbs (dispersed),19,switches,1635
+ising,zero 0.25 Gibbs (dispersed),19,rhat,1.0010283406978435
+ising,zero 0.25 Gibbs (dispersed),19,ess,1744.2275666191174
+ising,zero 0.25 Gibbs (dispersed),19,agreement_rhat,1.0002065399521296
+ising,zero 0.25 Gibbs (dispersed),19,agreement_ess,4052.5610033404464
+ising,zero 0.25 Gibbs (dispersed),19,mean_positive,0.5003703703703705
+ising,zero 0.25 Gibbs (dispersed),19,mae,0.006527777777777719
+ising,zero 0.25 Gibbs (dispersed),19,max_error,0.016666666666667662
+ising,zero 0.25 Gibbs (dispersed),19,agreement,0.6339409722222222
+ising,zero 0.25 Gibbs (dispersed),19,agreement_error,0.0014839106658337542
+ising,zero 0.25 Gibbs (dispersed),19,mean_magnetization,0.0007407407407409305
+ising,zero 0.25 Gibbs (dispersed),19,magnetization_tv,0.009447024534206962
+ising,zero 0.25 Flip (dispersed),19,seconds,0.15021383299608715
+ising,zero 0.25 Flip (dispersed),19,proposals,603
+ising,zero 0.25 Flip (dispersed),19,accepted,603
+ising,zero 0.25 Flip (dispersed),19,acceptance,1.0
+ising,zero 0.25 Flip (dispersed),19,switches,1794
+ising,zero 0.25 Flip (dispersed),19,rhat,1.0001805536376258
+ising,zero 0.25 Flip (dispersed),19,ess,2317.8714683757407
+ising,zero 0.25 Flip (dispersed),19,agreement_rhat,1.0001797662194667
+ising,zero 0.25 Flip (dispersed),19,agreement_ess,3955.3013058785436
+ising,zero 0.25 Flip (dispersed),19,mean_positive,0.4993981481481482
+ising,zero 0.25 Flip (dispersed),19,mae,0.005833333333333314
+ising,zero 0.25 Flip (dispersed),19,max_error,0.018958333333334354
+ising,zero 0.25 Flip (dispersed),19,agreement,0.6350868055555556
+ising,zero 0.25 Flip (dispersed),19,agreement_error,0.0026297439991671556
+ising,zero 0.25 Flip (dispersed),19,mean_magnetization,-0.0012037037037035958
+ising,zero 0.25 Flip (dispersed),19,magnetization_tv,0.014304479036913165
+ising,zero 0.25 Gibbs (positive),41,seconds,0.1486597910115961
+ising,zero 0.25 Gibbs (positive),41,proposals,0
+ising,zero 0.25 Gibbs (positive),41,accepted,0
+ising,zero 0.25 Gibbs (positive),41,acceptance,
+ising,zero 0.25 Gibbs (positive),41,switches,1586
+ising,zero 0.25 Gibbs (positive),41,rhat,1.002481497326839
+ising,zero 0.25 Gibbs (positive),41,ess,1579.8899860193262
+ising,zero 0.25 Gibbs (positive),41,agreement_rhat,1.0001313618051422
+ising,zero 0.25 Gibbs (positive),41,agreement_ess,3540.2091598045313
+ising,zero 0.25 Gibbs (positive),41,mean_positive,0.49226851851851855
+ising,zero 0.25 Gibbs (positive),41,mae,0.007824074074074748
+ising,zero 0.25 Gibbs (positive),41,max_error,0.020000000000001017
+ising,zero 0.25 Gibbs (positive),41,agreement,0.62921875
+ising,zero 0.25 Gibbs (positive),41,agreement_error,0.003238311556388429
+ising,zero 0.25 Gibbs (positive),41,mean_magnetization,-0.0154629629629629
+ising,zero 0.25 Gibbs (positive),41,magnetization_tv,0.020791867439110823
+ising,zero 0.25 Flip (positive),41,seconds,0.15257295800256543
+ising,zero 0.25 Flip (positive),41,proposals,563
+ising,zero 0.25 Flip (positive),41,accepted,563
+ising,zero 0.25 Flip (positive),41,acceptance,1.0
+ising,zero 0.25 Flip (positive),41,switches,1712
+ising,zero 0.25 Flip (positive),41,rhat,1.0000851445019647
+ising,zero 0.25 Flip (positive),41,ess,2056.8282589122996
+ising,zero 0.25 Flip (positive),41,agreement_rhat,1.0001324027089278
+ising,zero 0.25 Flip (positive),41,agreement_ess,3806.253750510979
+ising,zero 0.25 Flip (positive),41,mean_positive,0.49182870370370374
+ising,zero 0.25 Flip (positive),41,mae,0.008217592592593248
+ising,zero 0.25 Flip (positive),41,max_error,0.018333333333334312
+ising,zero 0.25 Flip (positive),41,agreement,0.6322395833333333
+ising,zero 0.25 Flip (positive),41,agreement_error,0.0002174782230551786
+ising,zero 0.25 Flip (positive),41,mean_magnetization,-0.01634259259259252
+ising,zero 0.25 Flip (positive),41,magnetization_tv,0.018083534105777475
+ising,zero 0.25 Gibbs (dispersed),41,seconds,0.14864441598183475
+ising,zero 0.25 Gibbs (dispersed),41,proposals,0
+ising,zero 0.25 Gibbs (dispersed),41,accepted,0
+ising,zero 0.25 Gibbs (dispersed),41,acceptance,
+ising,zero 0.25 Gibbs (dispersed),41,switches,1586
+ising,zero 0.25 Gibbs (dispersed),41,rhat,1.002481497326839
+ising,zero 0.25 Gibbs (dispersed),41,ess,1579.8899860193262
+ising,zero 0.25 Gibbs (dispersed),41,agreement_rhat,1.0001313618051422
+ising,zero 0.25 Gibbs (dispersed),41,agreement_ess,3540.2091598045313
+ising,zero 0.25 Gibbs (dispersed),41,mean_positive,0.49226851851851855
+ising,zero 0.25 Gibbs (dispersed),41,mae,0.007824074074074748
+ising,zero 0.25 Gibbs (dispersed),41,max_error,0.020000000000001017
+ising,zero 0.25 Gibbs (dispersed),41,agreement,0.62921875
+ising,zero 0.25 Gibbs (dispersed),41,agreement_error,0.003238311556388429
+ising,zero 0.25 Gibbs (dispersed),41,mean_magnetization,-0.0154629629629629
+ising,zero 0.25 Gibbs (dispersed),41,magnetization_tv,0.020791867439110823
+ising,zero 0.25 Flip (dispersed),41,seconds,0.15204416701453738
+ising,zero 0.25 Flip (dispersed),41,proposals,563
+ising,zero 0.25 Flip (dispersed),41,accepted,563
+ising,zero 0.25 Flip (dispersed),41,acceptance,1.0
+ising,zero 0.25 Flip (dispersed),41,switches,1712
+ising,zero 0.25 Flip (dispersed),41,rhat,1.0000851445019647
+ising,zero 0.25 Flip (dispersed),41,ess,2056.8282589122996
+ising,zero 0.25 Flip (dispersed),41,agreement_rhat,1.0001324027089278
+ising,zero 0.25 Flip (dispersed),41,agreement_ess,3806.253750510979
+ising,zero 0.25 Flip (dispersed),41,mean_positive,0.49182870370370374
+ising,zero 0.25 Flip (dispersed),41,mae,0.008217592592593248
+ising,zero 0.25 Flip (dispersed),41,max_error,0.018333333333334312
+ising,zero 0.25 Flip (dispersed),41,agreement,0.6322395833333333
+ising,zero 0.25 Flip (dispersed),41,agreement_error,0.0002174782230551786
+ising,zero 0.25 Flip (dispersed),41,mean_magnetization,-0.01634259259259252
+ising,zero 0.25 Flip (dispersed),41,magnetization_tv,0.018083534105777475
+ising,original 0.25 Exact,,log_z,7.419212861444118
+ising,original 0.25 Exact,,mean_positive,0.484464024854768
+ising,original 0.25 Exact,,mae,0.0
+ising,original 0.25 Exact,,max_error,0.0
+ising,original 0.25 Exact,,agreement,0.6057800032232394
+ising,original 0.25 Exact,,agreement_error,0.0
+ising,original 0.25 Exact,,mean_magnetization,-0.031071950290463946
+ising,original 0.25 Exact,,magnetization_tv,0.0
+ising,original 0.25 BP,,converged,1
+ising,original 0.25 BP,,iterations,28
+ising,original 0.25 BP,,residual,6.614353509348803e-11
+ising,original 0.25 BP,,mean_positive,0.48397257234624624
+ising,original 0.25 BP,,mae,0.0010396101097838173
+ising,original 0.25 BP,,max_error,0.0022141438373006195
+ising,original 0.25 BP,,agreement,
+ising,original 0.25 BP,,agreement_error,
+ising,original 0.25 BP,,mean_magnetization,-0.03205485530750751
+ising,original 0.25 BP,,magnetization_tv,
+ising,original 0.25 MF (-0.9),,iterations,22
+ising,original 0.25 MF (-0.9),,converged,1
+ising,original 0.25 MF (-0.9),,max_change,4.248718044053135e-11
+ising,original 0.25 MF (-0.9),,elbo,7.163624216598185
+ising,original 0.25 MF (-0.9),,reverse_kl,0.2555886448459326
+ising,original 0.25 MF (-0.9),,mean_positive,0.468382979831789
+ising,original 0.25 MF (-0.9),,mae,0.02568445806520027
+ising,original 0.25 MF (-0.9),,max_error,0.04547117389387845
+ising,original 0.25 MF (-0.9),,agreement,0.5211901866559676
+ising,original 0.25 MF (-0.9),,agreement_error,0.08458981656727182
+ising,original 0.25 MF (-0.9),,mean_magnetization,-0.06323404033642199
+ising,original 0.25 MF (-0.9),,magnetization_tv,0.17563569053024047
+ising,original 0.25 MF (0.0),,iterations,21
+ising,original 0.25 MF (0.0),,converged,1
+ising,original 0.25 MF (0.0),,max_change,8.382955440922046e-11
+ising,original 0.25 MF (0.0),,elbo,7.163624216598184
+ising,original 0.25 MF (0.0),,reverse_kl,0.25558864484593347
+ising,original 0.25 MF (0.0),,mean_positive,0.4683829798484067
+ising,original 0.25 MF (0.0),,mae,0.0256844580604849
+ising,original 0.25 MF (0.0),,max_error,0.045471173883692206
+ising,original 0.25 MF (0.0),,agreement,0.5211901866543173
+ising,original 0.25 MF (0.0),,agreement_error,0.08458981656892217
+ising,original 0.25 MF (0.0),,mean_magnetization,-0.06323404030318658
+ising,original 0.25 MF (0.0),,magnetization_tv,0.1756356905220543
+ising,original 0.25 MF (0.9),,iterations,23
+ising,original 0.25 MF (0.9),,converged,1
+ising,original 0.25 MF (0.9),,max_change,3.8433478621868744e-11
+ising,original 0.25 MF (0.9),,elbo,7.163624216598184
+ising,original 0.25 MF (0.9),,reverse_kl,0.25558864484593347
+ising,original 0.25 MF (0.9),,mean_positive,0.4683829798424346
+ising,original 0.25 MF (0.9),,mae,0.02568445806217953
+ising,original 0.25 MF (0.9),,max_error,0.045471173887353
+ising,original 0.25 MF (0.9),,agreement,0.5211901866549103
+ising,original 0.25 MF (0.9),,agreement_error,0.08458981656832909
+ising,original 0.25 MF (0.9),,mean_magnetization,-0.0632340403151308
+ising,original 0.25 MF (0.9),,magnetization_tv,0.17563569052499634
+ising,original 0.25 Gibbs (positive),7,seconds,0.14851962501415983
+ising,original 0.25 Gibbs (positive),7,proposals,0
+ising,original 0.25 Gibbs (positive),7,accepted,0
+ising,original 0.25 Gibbs (positive),7,acceptance,
+ising,original 0.25 Gibbs (positive),7,switches,1744
+ising,original 0.25 Gibbs (positive),7,rhat,1.0033755527461723
+ising,original 0.25 Gibbs (positive),7,ess,2137.3844806690468
+ising,original 0.25 Gibbs (positive),7,agreement_rhat,1.0006801125301648
+ising,original 0.25 Gibbs (positive),7,agreement_ess,4471.333291363411
+ising,original 0.25 Gibbs (positive),7,mean_positive,0.4862268518518518
+ising,original 0.25 Gibbs (positive),7,mae,0.007231465467746685
+ising,original 0.25 Gibbs (positive),7,max_error,0.014003614642776663
+ising,original 0.25 Gibbs (positive),7,agreement,0.6027777777777779
+ising,original 0.25 Gibbs (positive),7,agreement_error,0.0030022254454615815
+ising,original 0.25 Gibbs (positive),7,mean_magnetization,-0.027546296296296346
+ising,original 0.25 Gibbs (positive),7,magnetization_tv,0.020459921680435405
+ising,original 0.25 Flip (positive),7,seconds,0.15158358300686814
+ising,original 0.25 Flip (positive),7,proposals,580
+ising,original 0.25 Flip (positive),7,accepted,121
+ising,original 0.25 Flip (positive),7,acceptance,0.20862068965517241
+ising,original 0.25 Flip (positive),7,switches,1770
+ising,original 0.25 Flip (positive),7,rhat,1.003364236991197
+ising,original 0.25 Flip (positive),7,ess,2214.0400084687717
+ising,original 0.25 Flip (positive),7,agreement_rhat,1.0005332850444795
+ising,original 0.25 Flip (positive),7,agreement_ess,4436.327186114194
+ising,original 0.25 Flip (positive),7,mean_positive,0.4867592592592593
+ising,original 0.25 Flip (positive),7,mae,0.0075462192245936855
+ising,original 0.25 Flip (positive),7,max_error,0.016295281309443355
+ising,original 0.25 Flip (positive),7,agreement,0.6029166666666667
+ising,original 0.25 Flip (positive),7,agreement_error,0.002863336556572782
+ising,original 0.25 Flip (positive),7,mean_magnetization,-0.02648148148148144
+ising,original 0.25 Flip (positive),7,magnetization_tv,0.015429391723279237
+ising,original 0.25 Gibbs (dispersed),7,seconds,0.1477027919900138
+ising,original 0.25 Gibbs (dispersed),7,proposals,0
+ising,original 0.25 Gibbs (dispersed),7,accepted,0
+ising,original 0.25 Gibbs (dispersed),7,acceptance,
+ising,original 0.25 Gibbs (dispersed),7,switches,1744
+ising,original 0.25 Gibbs (dispersed),7,rhat,1.0033755527461723
+ising,original 0.25 Gibbs (dispersed),7,ess,2137.3844806690468
+ising,original 0.25 Gibbs (dispersed),7,agreement_rhat,1.0006801125301648
+ising,original 0.25 Gibbs (dispersed),7,agreement_ess,4471.333291363411
+ising,original 0.25 Gibbs (dispersed),7,mean_positive,0.4862268518518518
+ising,original 0.25 Gibbs (dispersed),7,mae,0.007231465467746685
+ising,original 0.25 Gibbs (dispersed),7,max_error,0.014003614642776663
+ising,original 0.25 Gibbs (dispersed),7,agreement,0.6027777777777779
+ising,original 0.25 Gibbs (dispersed),7,agreement_error,0.0030022254454615815
+ising,original 0.25 Gibbs (dispersed),7,mean_magnetization,-0.027546296296296346
+ising,original 0.25 Gibbs (dispersed),7,magnetization_tv,0.020459921680435405
+ising,original 0.25 Flip (dispersed),7,seconds,0.15123524999944493
+ising,original 0.25 Flip (dispersed),7,proposals,580
+ising,original 0.25 Flip (dispersed),7,accepted,121
+ising,original 0.25 Flip (dispersed),7,acceptance,0.20862068965517241
+ising,original 0.25 Flip (dispersed),7,switches,1770
+ising,original 0.25 Flip (dispersed),7,rhat,1.003364236991197
+ising,original 0.25 Flip (dispersed),7,ess,2214.0400084687717
+ising,original 0.25 Flip (dispersed),7,agreement_rhat,1.0005332850444795
+ising,original 0.25 Flip (dispersed),7,agreement_ess,4436.327186114194
+ising,original 0.25 Flip (dispersed),7,mean_positive,0.4867592592592593
+ising,original 0.25 Flip (dispersed),7,mae,0.0075462192245936855
+ising,original 0.25 Flip (dispersed),7,max_error,0.016295281309443355
+ising,original 0.25 Flip (dispersed),7,agreement,0.6029166666666667
+ising,original 0.25 Flip (dispersed),7,agreement_error,0.002863336556572782
+ising,original 0.25 Flip (dispersed),7,mean_magnetization,-0.02648148148148144
+ising,original 0.25 Flip (dispersed),7,magnetization_tv,0.015429391723279237
+ising,original 0.25 Gibbs (positive),19,seconds,0.14817791699897498
+ising,original 0.25 Gibbs (positive),19,proposals,0
+ising,original 0.25 Gibbs (positive),19,accepted,0
+ising,original 0.25 Gibbs (positive),19,acceptance,
+ising,original 0.25 Gibbs (positive),19,switches,1751
+ising,original 0.25 Gibbs (positive),19,rhat,1.000197971182368
+ising,original 0.25 Gibbs (positive),19,ess,2159.4593587731238
+ising,original 0.25 Gibbs (positive),19,agreement_rhat,1.0001548863236978
+ising,original 0.25 Gibbs (positive),19,agreement_ess,4531.197680605395
+ising,original 0.25 Gibbs (positive),19,mean_positive,0.48520833333333335
+ising,original 0.25 Gibbs (positive),19,mae,0.0046977895610682925
+ising,original 0.25 Gibbs (positive),19,max_error,0.015045281309443381
+ising,original 0.25 Gibbs (positive),19,agreement,0.6038368055555556
+ising,original 0.25 Gibbs (positive),19,agreement_error,0.0019431976676838048
+ising,original 0.25 Gibbs (positive),19,mean_magnetization,-0.029583333333333295
+ising,original 0.25 Gibbs (positive),19,magnetization_tv,0.009981450040543252
+ising,original 0.25 Flip (positive),19,seconds,0.1518497499928344
+ising,original 0.25 Flip (positive),19,proposals,603
+ising,original 0.25 Flip (positive),19,accepted,133
+ising,original 0.25 Flip (positive),19,acceptance,0.22056384742951907
+ising,original 0.25 Flip (positive),19,switches,1773
+ising,original 0.25 Flip (positive),19,rhat,0.999590327909561
+ising,original 0.25 Flip (positive),19,ess,2361.9137586973698
+ising,original 0.25 Flip (positive),19,agreement_rhat,1.0004251639389288
+ising,original 0.25 Flip (positive),19,agreement_ess,4547.731452870383
+ising,original 0.25 Flip (positive),19,mean_positive,0.48564814814814816
+ising,original 0.25 Flip (positive),19,mae,0.004752758463061668
+ising,original 0.25 Flip (positive),19,max_error,0.015670281309443368
+ising,original 0.25 Flip (positive),19,agreement,0.6045138888888889
+ising,original 0.25 Flip (positive),19,agreement_error,0.0012661143343505321
+ising,original 0.25 Flip (positive),19,mean_magnetization,-0.028703703703703676
+ising,original 0.25 Flip (positive),19,magnetization_tv,0.007950228067957785
+ising,original 0.25 Gibbs (dispersed),19,seconds,0.14989124998101033
+ising,original 0.25 Gibbs (dispersed),19,proposals,0
+ising,original 0.25 Gibbs (dispersed),19,accepted,0
+ising,original 0.25 Gibbs (dispersed),19,acceptance,
+ising,original 0.25 Gibbs (dispersed),19,switches,1751
+ising,original 0.25 Gibbs (dispersed),19,rhat,1.000197971182368
+ising,original 0.25 Gibbs (dispersed),19,ess,2159.4593587731238
+ising,original 0.25 Gibbs (dispersed),19,agreement_rhat,1.0001548863236978
+ising,original 0.25 Gibbs (dispersed),19,agreement_ess,4531.197680605395
+ising,original 0.25 Gibbs (dispersed),19,mean_positive,0.48520833333333335
+ising,original 0.25 Gibbs (dispersed),19,mae,0.0046977895610682925
+ising,original 0.25 Gibbs (dispersed),19,max_error,0.015045281309443381
+ising,original 0.25 Gibbs (dispersed),19,agreement,0.6038368055555556
+ising,original 0.25 Gibbs (dispersed),19,agreement_error,0.0019431976676838048
+ising,original 0.25 Gibbs (dispersed),19,mean_magnetization,-0.029583333333333295
+ising,original 0.25 Gibbs (dispersed),19,magnetization_tv,0.009981450040543252
+ising,original 0.25 Flip (dispersed),19,seconds,0.15265249999356456
+ising,original 0.25 Flip (dispersed),19,proposals,603
+ising,original 0.25 Flip (dispersed),19,accepted,133
+ising,original 0.25 Flip (dispersed),19,acceptance,0.22056384742951907
+ising,original 0.25 Flip (dispersed),19,switches,1773
+ising,original 0.25 Flip (dispersed),19,rhat,0.999590327909561
+ising,original 0.25 Flip (dispersed),19,ess,2361.9137586973698
+ising,original 0.25 Flip (dispersed),19,agreement_rhat,1.0004251639389288
+ising,original 0.25 Flip (dispersed),19,agreement_ess,4547.731452870383
+ising,original 0.25 Flip (dispersed),19,mean_positive,0.48564814814814816
+ising,original 0.25 Flip (dispersed),19,mae,0.004752758463061668
+ising,original 0.25 Flip (dispersed),19,max_error,0.015670281309443368
+ising,original 0.25 Flip (dispersed),19,agreement,0.6045138888888889
+ising,original 0.25 Flip (dispersed),19,agreement_error,0.0012661143343505321
+ising,original 0.25 Flip (dispersed),19,mean_magnetization,-0.028703703703703676
+ising,original 0.25 Flip (dispersed),19,magnetization_tv,0.007950228067957785
+ising,original 0.25 Gibbs (positive),41,seconds,0.14815333299338818
+ising,original 0.25 Gibbs (positive),41,proposals,0
+ising,original 0.25 Gibbs (positive),41,accepted,0
+ising,original 0.25 Gibbs (positive),41,acceptance,
+ising,original 0.25 Gibbs (positive),41,switches,1737
+ising,original 0.25 Gibbs (positive),41,rhat,1.0012590420499863
+ising,original 0.25 Gibbs (positive),41,ess,2003.698723636807
+ising,original 0.25 Gibbs (positive),41,agreement_rhat,0.9997042002230346
+ising,original 0.25 Gibbs (positive),41,agreement_ess,3917.1146508158213
+ising,original 0.25 Gibbs (positive),41,mean_positive,0.48097222222222213
+ising,original 0.25 Gibbs (positive),41,mae,0.004328989191930619
+ising,original 0.25 Gibbs (positive),41,max_error,0.012263576954123223
+ising,original 0.25 Gibbs (positive),41,agreement,0.6059722222222222
+ising,original 0.25 Gibbs (positive),41,agreement_error,0.00019221899898280714
+ising,original 0.25 Gibbs (positive),41,mean_magnetization,-0.03805555555555573
+ising,original 0.25 Gibbs (positive),41,magnetization_tv,0.019337847467538367
+ising,original 0.25 Flip (positive),41,seconds,0.15368479100288823
+ising,original 0.25 Flip (positive),41,proposals,563
+ising,original 0.25 Flip (positive),41,accepted,108
+ising,original 0.25 Flip (positive),41,acceptance,0.19182948490230906
+ising,original 0.25 Flip (positive),41,switches,1763
+ising,original 0.25 Flip (positive),41,rhat,1.0006443133083074
+ising,original 0.25 Flip (positive),41,ess,2147.4604625358584
+ising,original 0.25 Flip (positive),41,agreement_rhat,0.9998917329807214
+ising,original 0.25 Flip (positive),41,agreement_ess,3976.486010491133
+ising,original 0.25 Flip (positive),41,mean_positive,0.47935185185185186
+ising,original 0.25 Flip (positive),41,mae,0.005820533186621735
+ising,original 0.25 Flip (positive),41,max_error,0.013305243620789886
+ising,original 0.25 Flip (positive),41,agreement,0.6071354166666667
+ising,original 0.25 Flip (positive),41,agreement_error,0.0013554134434272669
+ising,original 0.25 Flip (positive),41,mean_magnetization,-0.041296296296296275
+ising,original 0.25 Flip (positive),41,magnetization_tv,0.019801644700000898
+ising,original 0.25 Gibbs (dispersed),41,seconds,0.15155304200015962
+ising,original 0.25 Gibbs (dispersed),41,proposals,0
+ising,original 0.25 Gibbs (dispersed),41,accepted,0
+ising,original 0.25 Gibbs (dispersed),41,acceptance,
+ising,original 0.25 Gibbs (dispersed),41,switches,1737
+ising,original 0.25 Gibbs (dispersed),41,rhat,1.0012590420499863
+ising,original 0.25 Gibbs (dispersed),41,ess,2003.698723636807
+ising,original 0.25 Gibbs (dispersed),41,agreement_rhat,0.9997042002230346
+ising,original 0.25 Gibbs (dispersed),41,agreement_ess,3917.1146508158213
+ising,original 0.25 Gibbs (dispersed),41,mean_positive,0.48097222222222213
+ising,original 0.25 Gibbs (dispersed),41,mae,0.004328989191930619
+ising,original 0.25 Gibbs (dispersed),41,max_error,0.012263576954123223
+ising,original 0.25 Gibbs (dispersed),41,agreement,0.6059722222222222
+ising,original 0.25 Gibbs (dispersed),41,agreement_error,0.00019221899898280714
+ising,original 0.25 Gibbs (dispersed),41,mean_magnetization,-0.03805555555555573
+ising,original 0.25 Gibbs (dispersed),41,magnetization_tv,0.019337847467538367
+ising,original 0.25 Flip (dispersed),41,seconds,0.1509125419834163
+ising,original 0.25 Flip (dispersed),41,proposals,563
+ising,original 0.25 Flip (dispersed),41,accepted,108
+ising,original 0.25 Flip (dispersed),41,acceptance,0.19182948490230906
+ising,original 0.25 Flip (dispersed),41,switches,1763
+ising,original 0.25 Flip (dispersed),41,rhat,1.0006443133083074
+ising,original 0.25 Flip (dispersed),41,ess,2147.4604625358584
+ising,original 0.25 Flip (dispersed),41,agreement_rhat,0.9998917329807214
+ising,original 0.25 Flip (dispersed),41,agreement_ess,3976.486010491133
+ising,original 0.25 Flip (dispersed),41,mean_positive,0.47935185185185186
+ising,original 0.25 Flip (dispersed),41,mae,0.005820533186621735
+ising,original 0.25 Flip (dispersed),41,max_error,0.013305243620789886
+ising,original 0.25 Flip (dispersed),41,agreement,0.6071354166666667
+ising,original 0.25 Flip (dispersed),41,agreement_error,0.0013554134434272669
+ising,original 0.25 Flip (dispersed),41,mean_magnetization,-0.041296296296296275
+ising,original 0.25 Flip (dispersed),41,magnetization_tv,0.019801644700000898
+ising,zero 0.50 Exact,,log_z,7.891524502190666
+ising,zero 0.50 Exact,,mean_positive,0.4999999999999995
+ising,zero 0.50 Exact,,mae,0.0
+ising,zero 0.50 Exact,,max_error,0.0
+ising,zero 0.50 Exact,,agreement,0.7930148838995724
+ising,zero 0.50 Exact,,agreement_error,0.0
+ising,zero 0.50 Exact,,mean_magnetization,-9.992007221626409e-16
+ising,zero 0.50 Exact,,magnetization_tv,0.0
+ising,zero 0.50 BP,,converged,1
+ising,zero 0.50 BP,,iterations,1
+ising,zero 0.50 BP,,residual,0.0
+ising,zero 0.50 BP,,mean_positive,0.5
+ising,zero 0.50 BP,,mae,5.181040781584064e-16
+ising,zero 0.50 BP,,max_error,7.771561172376096e-16
+ising,zero 0.50 BP,,agreement,
+ising,zero 0.50 BP,,agreement_error,
+ising,zero 0.50 BP,,mean_magnetization,0.0
+ising,zero 0.50 BP,,magnetization_tv,
+ising,zero 0.50 MF (-0.9),,iterations,17
+ising,zero 0.50 MF (-0.9),,converged,1
+ising,zero 0.50 MF (-0.9),,max_change,7.633915721783069e-11
+ising,zero 0.50 MF (-0.9),,elbo,6.876536970513526
+ising,zero 0.50 MF (-0.9),,reverse_kl,1.0149875316771402
+ising,zero 0.50 MF (-0.9),,mean_positive,0.11904507671318584
+ising,zero 0.50 MF (-0.9),,mae,0.3809549232868137
+ising,zero 0.50 MF (-0.9),,max_error,0.46262820031248003
+ising,zero 0.50 MF (-0.9),,agreement,0.8068508914500623
+ising,zero 0.50 MF (-0.9),,agreement_error,0.01383600755048986
+ising,zero 0.50 MF (-0.9),,mean_magnetization,-0.7619098465736283
+ising,zero 0.50 MF (-0.9),,magnetization_tv,0.5624776082680538
+ising,zero 0.50 MF (0.0),,iterations,1
+ising,zero 0.50 MF (0.0),,converged,1
+ising,zero 0.50 MF (0.0),,max_change,0.0
+ising,zero 0.50 MF (0.0),,elbo,6.238324625039508
+ising,zero 0.50 MF (0.0),,reverse_kl,1.6531998771511587
+ising,zero 0.50 MF (0.0),,mean_positive,0.5
+ising,zero 0.50 MF (0.0),,mae,5.181040781584064e-16
+ising,zero 0.50 MF (0.0),,max_error,7.771561172376096e-16
+ising,zero 0.50 MF (0.0),,agreement,0.5
+ising,zero 0.50 MF (0.0),,agreement_error,0.2930148838995724
+ising,zero 0.50 MF (0.0),,mean_magnetization,0.0
+ising,zero 0.50 MF (0.0),,magnetization_tv,0.5360979740893697
+ising,zero 0.50 MF (0.9),,iterations,17
+ising,zero 0.50 MF (0.9),,converged,1
+ising,zero 0.50 MF (0.9),,max_change,7.633915721783069e-11
+ising,zero 0.50 MF (0.9),,elbo,6.876536970513526
+ising,zero 0.50 MF (0.9),,reverse_kl,1.0149875316771402
+ising,zero 0.50 MF (0.9),,mean_positive,0.8809549232868141
+ising,zero 0.50 MF (0.9),,mae,0.38095492328681463
+ising,zero 0.50 MF (0.9),,max_error,0.4626282003124812
+ising,zero 0.50 MF (0.9),,agreement,0.8068508914500623
+ising,zero 0.50 MF (0.9),,agreement_error,0.01383600755048986
+ising,zero 0.50 MF (0.9),,mean_magnetization,0.7619098465736283
+ising,zero 0.50 MF (0.9),,magnetization_tv,0.5624776082680538
+ising,zero 0.50 Gibbs (positive),7,seconds,0.14808145799906924
+ising,zero 0.50 Gibbs (positive),7,proposals,0
+ising,zero 0.50 Gibbs (positive),7,accepted,0
+ising,zero 0.50 Gibbs (positive),7,acceptance,
+ising,zero 0.50 Gibbs (positive),7,switches,597
+ising,zero 0.50 Gibbs (positive),7,rhat,1.0171191777026527
+ising,zero 0.50 Gibbs (positive),7,ess,306.134040695823
+ising,zero 0.50 Gibbs (positive),7,agreement_rhat,1.0011400961092576
+ising,zero 0.50 Gibbs (positive),7,agreement_ess,2138.3883187915258
+ising,zero 0.50 Gibbs (positive),7,mean_positive,0.5046527777777778
+ising,zero 0.50 Gibbs (positive),7,mae,0.006921296296296582
+ising,zero 0.50 Gibbs (positive),7,max_error,0.010833333333334083
+ising,zero 0.50 Gibbs (positive),7,agreement,0.7863888888888889
+ising,zero 0.50 Gibbs (positive),7,agreement_error,0.006625995010683505
+ising,zero 0.50 Gibbs (positive),7,mean_magnetization,0.009305555555555678
+ising,zero 0.50 Gibbs (positive),7,magnetization_tv,0.023663274702256626
+ising,zero 0.50 Flip (positive),7,seconds,0.15133162497659214
+ising,zero 0.50 Flip (positive),7,proposals,580
+ising,zero 0.50 Flip (positive),7,accepted,580
+ising,zero 0.50 Flip (positive),7,acceptance,1.0
+ising,zero 0.50 Flip (positive),7,switches,986
+ising,zero 0.50 Flip (positive),7,rhat,1.0030546570710617
+ising,zero 0.50 Flip (positive),7,ess,838.79195555798
+ising,zero 0.50 Flip (positive),7,agreement_rhat,1.0014914765791907
+ising,zero 0.50 Flip (positive),7,agreement_ess,2002.5974227212957
+ising,zero 0.50 Flip (positive),7,mean_positive,0.5011111111111111
+ising,zero 0.50 Flip (positive),7,mae,0.0037037037037037585
+ising,zero 0.50 Flip (positive),7,max_error,0.011041666666666838
+ising,zero 0.50 Flip (positive),7,agreement,0.7866319444444444
+ising,zero 0.50 Flip (positive),7,agreement_error,0.006382939455128023
+ising,zero 0.50 Flip (positive),7,mean_magnetization,0.0022222222222221255
+ising,zero 0.50 Flip (positive),7,magnetization_tv,0.018102198055139275
+ising,zero 0.50 Gibbs (dispersed),7,seconds,0.1478420830098912
+ising,zero 0.50 Gibbs (dispersed),7,proposals,0
+ising,zero 0.50 Gibbs (dispersed),7,accepted,0
+ising,zero 0.50 Gibbs (dispersed),7,acceptance,
+ising,zero 0.50 Gibbs (dispersed),7,switches,597
+ising,zero 0.50 Gibbs (dispersed),7,rhat,1.0171191777026527
+ising,zero 0.50 Gibbs (dispersed),7,ess,306.134040695823
+ising,zero 0.50 Gibbs (dispersed),7,agreement_rhat,1.0011400961092576
+ising,zero 0.50 Gibbs (dispersed),7,agreement_ess,2138.3883187915258
+ising,zero 0.50 Gibbs (dispersed),7,mean_positive,0.5046527777777778
+ising,zero 0.50 Gibbs (dispersed),7,mae,0.006921296296296582
+ising,zero 0.50 Gibbs (dispersed),7,max_error,0.010833333333334083
+ising,zero 0.50 Gibbs (dispersed),7,agreement,0.7863888888888889
+ising,zero 0.50 Gibbs (dispersed),7,agreement_error,0.006625995010683505
+ising,zero 0.50 Gibbs (dispersed),7,mean_magnetization,0.009305555555555678
+ising,zero 0.50 Gibbs (dispersed),7,magnetization_tv,0.023663274702256626
+ising,zero 0.50 Flip (dispersed),7,seconds,0.1513454170199111
+ising,zero 0.50 Flip (dispersed),7,proposals,580
+ising,zero 0.50 Flip (dispersed),7,accepted,580
+ising,zero 0.50 Flip (dispersed),7,acceptance,1.0
+ising,zero 0.50 Flip (dispersed),7,switches,986
+ising,zero 0.50 Flip (dispersed),7,rhat,1.0030546570710617
+ising,zero 0.50 Flip (dispersed),7,ess,838.79195555798
+ising,zero 0.50 Flip (dispersed),7,agreement_rhat,1.0014914765791907
+ising,zero 0.50 Flip (dispersed),7,agreement_ess,2002.5974227212957
+ising,zero 0.50 Flip (dispersed),7,mean_positive,0.5011111111111111
+ising,zero 0.50 Flip (dispersed),7,mae,0.0037037037037037585
+ising,zero 0.50 Flip (dispersed),7,max_error,0.011041666666666838
+ising,zero 0.50 Flip (dispersed),7,agreement,0.7866319444444444
+ising,zero 0.50 Flip (dispersed),7,agreement_error,0.006382939455128023
+ising,zero 0.50 Flip (dispersed),7,mean_magnetization,0.0022222222222221255
+ising,zero 0.50 Flip (dispersed),7,magnetization_tv,0.018102198055139275
+ising,zero 0.50 Gibbs (positive),19,seconds,0.14753162499982864
+ising,zero 0.50 Gibbs (positive),19,proposals,0
+ising,zero 0.50 Gibbs (positive),19,accepted,0
+ising,zero 0.50 Gibbs (positive),19,acceptance,
+ising,zero 0.50 Gibbs (positive),19,switches,593
+ising,zero 0.50 Gibbs (positive),19,rhat,1.0025087791375258
+ising,zero 0.50 Gibbs (positive),19,ess,367.96635244768095
+ising,zero 0.50 Gibbs (positive),19,agreement_rhat,1.0010735115258194
+ising,zero 0.50 Gibbs (positive),19,agreement_ess,2389.318032185982
+ising,zero 0.50 Gibbs (positive),19,mean_positive,0.5040277777777777
+ising,zero 0.50 Gibbs (positive),19,mae,0.005185185185185453
+ising,zero 0.50 Gibbs (positive),19,max_error,0.011666666666667325
+ising,zero 0.50 Gibbs (positive),19,agreement,0.79703125
+ising,zero 0.50 Gibbs (positive),19,agreement_error,0.004016366100427549
+ising,zero 0.50 Gibbs (positive),19,mean_magnetization,0.008055555555555483
+ising,zero 0.50 Gibbs (positive),19,magnetization_tv,0.011481135278194065
+ising,zero 0.50 Flip (positive),19,seconds,0.1509442090173252
+ising,zero 0.50 Flip (positive),19,proposals,603
+ising,zero 0.50 Flip (positive),19,accepted,603
+ising,zero 0.50 Flip (positive),19,acceptance,1.0
+ising,zero 0.50 Flip (positive),19,switches,988
+ising,zero 0.50 Flip (positive),19,rhat,1.0033422112119037
+ising,zero 0.50 Flip (positive),19,ess,948.9801959946166
+ising,zero 0.50 Flip (positive),19,agreement_rhat,1.0002007332115084
+ising,zero 0.50 Flip (positive),19,agreement_ess,2153.0294848011545
+ising,zero 0.50 Flip (positive),19,mean_positive,0.49921296296296297
+ising,zero 0.50 Flip (positive),19,mae,0.004722222222222128
+ising,zero 0.50 Flip (positive),19,max_error,0.008124999999999716
+ising,zero 0.50 Flip (positive),19,agreement,0.7964756944444444
+ising,zero 0.50 Flip (positive),19,agreement_error,0.0034608105448720172
+ising,zero 0.50 Flip (positive),19,mean_magnetization,-0.001574074074074061
+ising,zero 0.50 Flip (positive),19,magnetization_tv,0.01403784464433697
+ising,zero 0.50 Gibbs (dispersed),19,seconds,0.1463209170033224
+ising,zero 0.50 Gibbs (dispersed),19,proposals,0
+ising,zero 0.50 Gibbs (dispersed),19,accepted,0
+ising,zero 0.50 Gibbs (dispersed),19,acceptance,
+ising,zero 0.50 Gibbs (dispersed),19,switches,593
+ising,zero 0.50 Gibbs (dispersed),19,rhat,1.0025087791375258
+ising,zero 0.50 Gibbs (dispersed),19,ess,367.96635244768095
+ising,zero 0.50 Gibbs (dispersed),19,agreement_rhat,1.0010735115258194
+ising,zero 0.50 Gibbs (dispersed),19,agreement_ess,2389.318032185982
+ising,zero 0.50 Gibbs (dispersed),19,mean_positive,0.5040277777777777
+ising,zero 0.50 Gibbs (dispersed),19,mae,0.005185185185185453
+ising,zero 0.50 Gibbs (dispersed),19,max_error,0.011666666666667325
+ising,zero 0.50 Gibbs (dispersed),19,agreement,0.79703125
+ising,zero 0.50 Gibbs (dispersed),19,agreement_error,0.004016366100427549
+ising,zero 0.50 Gibbs (dispersed),19,mean_magnetization,0.008055555555555483
+ising,zero 0.50 Gibbs (dispersed),19,magnetization_tv,0.011481135278194065
+ising,zero 0.50 Flip (dispersed),19,seconds,0.14917070799856447
+ising,zero 0.50 Flip (dispersed),19,proposals,603
+ising,zero 0.50 Flip (dispersed),19,accepted,603
+ising,zero 0.50 Flip (dispersed),19,acceptance,1.0
+ising,zero 0.50 Flip (dispersed),19,switches,988
+ising,zero 0.50 Flip (dispersed),19,rhat,1.0033422112119037
+ising,zero 0.50 Flip (dispersed),19,ess,948.9801959946166
+ising,zero 0.50 Flip (dispersed),19,agreement_rhat,1.0002007332115084
+ising,zero 0.50 Flip (dispersed),19,agreement_ess,2153.0294848011545
+ising,zero 0.50 Flip (dispersed),19,mean_positive,0.49921296296296297
+ising,zero 0.50 Flip (dispersed),19,mae,0.004722222222222128
+ising,zero 0.50 Flip (dispersed),19,max_error,0.008124999999999716
+ising,zero 0.50 Flip (dispersed),19,agreement,0.7964756944444444
+ising,zero 0.50 Flip (dispersed),19,agreement_error,0.0034608105448720172
+ising,zero 0.50 Flip (dispersed),19,mean_magnetization,-0.001574074074074061
+ising,zero 0.50 Flip (dispersed),19,magnetization_tv,0.01403784464433697
+ising,zero 0.50 Gibbs (positive),41,seconds,0.1464094590046443
+ising,zero 0.50 Gibbs (positive),41,proposals,0
+ising,zero 0.50 Gibbs (positive),41,accepted,0
+ising,zero 0.50 Gibbs (positive),41,acceptance,
+ising,zero 0.50 Gibbs (positive),41,switches,568
+ising,zero 0.50 Gibbs (positive),41,rhat,1.01086094040228
+ising,zero 0.50 Gibbs (positive),41,ess,365.4943883095217
+ising,zero 0.50 Gibbs (positive),41,agreement_rhat,1.0016614693218955
+ising,zero 0.50 Gibbs (positive),41,agreement_ess,2057.6368677736305
+ising,zero 0.50 Gibbs (positive),41,mean_positive,0.4876851851851851
+ising,zero 0.50 Gibbs (positive),41,mae,0.012314814814814298
+ising,zero 0.50 Gibbs (positive),41,max_error,0.022916666666666197
+ising,zero 0.50 Gibbs (positive),41,agreement,0.7912326388888888
+ising,zero 0.50 Gibbs (positive),41,agreement_error,0.0017822450106835808
+ising,zero 0.50 Gibbs (positive),41,mean_magnetization,-0.02462962962962978
+ising,zero 0.50 Gibbs (positive),41,magnetization_tv,0.024159452679926936
+ising,zero 0.50 Flip (positive),41,seconds,0.14939845900516957
+ising,zero 0.50 Flip (positive),41,proposals,563
+ising,zero 0.50 Flip (positive),41,accepted,563
+ising,zero 0.50 Flip (positive),41,acceptance,1.0
+ising,zero 0.50 Flip (positive),41,switches,958
+ising,zero 0.50 Flip (positive),41,rhat,1.0030718234669458
+ising,zero 0.50 Flip (positive),41,ess,955.3317320080334
+ising,zero 0.50 Flip (positive),41,agreement_rhat,0.9997977277712716
+ising,zero 0.50 Flip (positive),41,agreement_ess,2069.5306307010687
+ising,zero 0.50 Flip (positive),41,mean_positive,0.4728935185185185
+ising,zero 0.50 Flip (positive),41,mae,0.027106481481480958
+ising,zero 0.50 Flip (positive),41,max_error,0.0385416666666662
+ising,zero 0.50 Flip (positive),41,agreement,0.7892881944444444
+ising,zero 0.50 Flip (positive),41,agreement_error,0.003726689455127996
+ising,zero 0.50 Flip (positive),41,mean_magnetization,-0.05421296296296296
+ising,zero 0.50 Flip (positive),41,magnetization_tv,0.03970002864955146
+ising,zero 0.50 Gibbs (dispersed),41,seconds,0.14764912499231286
+ising,zero 0.50 Gibbs (dispersed),41,proposals,0
+ising,zero 0.50 Gibbs (dispersed),41,accepted,0
+ising,zero 0.50 Gibbs (dispersed),41,acceptance,
+ising,zero 0.50 Gibbs (dispersed),41,switches,568
+ising,zero 0.50 Gibbs (dispersed),41,rhat,1.01086094040228
+ising,zero 0.50 Gibbs (dispersed),41,ess,365.4943883095217
+ising,zero 0.50 Gibbs (dispersed),41,agreement_rhat,1.0016614693218955
+ising,zero 0.50 Gibbs (dispersed),41,agreement_ess,2057.6368677736305
+ising,zero 0.50 Gibbs (dispersed),41,mean_positive,0.4876851851851851
+ising,zero 0.50 Gibbs (dispersed),41,mae,0.012314814814814298
+ising,zero 0.50 Gibbs (dispersed),41,max_error,0.022916666666666197
+ising,zero 0.50 Gibbs (dispersed),41,agreement,0.7912326388888888
+ising,zero 0.50 Gibbs (dispersed),41,agreement_error,0.0017822450106835808
+ising,zero 0.50 Gibbs (dispersed),41,mean_magnetization,-0.02462962962962978
+ising,zero 0.50 Gibbs (dispersed),41,magnetization_tv,0.024159452679926936
+ising,zero 0.50 Flip (dispersed),41,seconds,0.1512116670201067
+ising,zero 0.50 Flip (dispersed),41,proposals,563
+ising,zero 0.50 Flip (dispersed),41,accepted,563
+ising,zero 0.50 Flip (dispersed),41,acceptance,1.0
+ising,zero 0.50 Flip (dispersed),41,switches,958
+ising,zero 0.50 Flip (dispersed),41,rhat,1.0030718234669458
+ising,zero 0.50 Flip (dispersed),41,ess,955.3317320080334
+ising,zero 0.50 Flip (dispersed),41,agreement_rhat,0.9997977277712716
+ising,zero 0.50 Flip (dispersed),41,agreement_ess,2069.5306307010687
+ising,zero 0.50 Flip (dispersed),41,mean_positive,0.4728935185185185
+ising,zero 0.50 Flip (dispersed),41,mae,0.027106481481480958
+ising,zero 0.50 Flip (dispersed),41,max_error,0.0385416666666662
+ising,zero 0.50 Flip (dispersed),41,agreement,0.7892881944444444
+ising,zero 0.50 Flip (dispersed),41,agreement_error,0.003726689455127996
+ising,zero 0.50 Flip (dispersed),41,mean_magnetization,-0.05421296296296296
+ising,zero 0.50 Flip (dispersed),41,magnetization_tv,0.03970002864955146
+ising,original 0.50 Exact,,log_z,8.436864788658008
+ising,original 0.50 Exact,,mean_positive,0.47744842079806715
+ising,original 0.50 Exact,,mae,0.0
+ising,original 0.50 Exact,,max_error,0.0
+ising,original 0.50 Exact,,agreement,0.7380578664268942
+ising,original 0.50 Exact,,agreement_error,0.0
+ising,original 0.50 Exact,,mean_magnetization,-0.045103158403865695
+ising,original 0.50 Exact,,magnetization_tv,0.0
+ising,original 0.50 BP,,converged,1
+ising,original 0.50 BP,,iterations,71
+ising,original 0.50 BP,,residual,8.170747758939889e-11
+ising,original 0.50 BP,,mean_positive,0.4642435354513721
+ising,original 0.50 BP,,mae,0.019802955000861266
+ising,original 0.50 BP,,max_error,0.037668626391343274
+ising,original 0.50 BP,,agreement,
+ising,original 0.50 BP,,agreement_error,
+ising,original 0.50 BP,,mean_magnetization,-0.07151292909725582
+ising,original 0.50 BP,,magnetization_tv,
+ising,original 0.50 MF (-0.9),,iterations,43
+ising,original 0.50 MF (-0.9),,converged,1
+ising,original 0.50 MF (-0.9),,max_change,7.739908713944033e-11
+ising,original 0.50 MF (-0.9),,elbo,7.581350360113311
+ising,original 0.50 MF (-0.9),,reverse_kl,0.855514428544697
+ising,original 0.50 MF (-0.9),,mean_positive,0.2886906650843905
+ising,original 0.50 MF (-0.9),,mae,0.1906238887075549
+ising,original 0.50 MF (-0.9),,max_error,0.30802521565884716
+ising,original 0.50 MF (-0.9),,agreement,0.6493262895325217
+ising,original 0.50 MF (-0.9),,agreement_error,0.0887315768943725
+ising,original 0.50 MF (-0.9),,mean_magnetization,-0.422618669831219
+ising,original 0.50 MF (-0.9),,magnetization_tv,0.4613430902096462
+ising,original 0.50 MF (0.0),,iterations,47
+ising,original 0.50 MF (0.0),,converged,1
+ising,original 0.50 MF (0.0),,max_change,6.839334654173967e-11
+ising,original 0.50 MF (0.0),,elbo,7.58135036011331
+ising,original 0.50 MF (0.0),,reverse_kl,0.8555144285446978
+ising,original 0.50 MF (0.0),,mean_positive,0.28869066512617064
+ising,original 0.50 MF (0.0),,mae,0.1906238886868454
+ising,original 0.50 MF (0.0),,max_error,0.30802521561544743
+ising,original 0.50 MF (0.0),,agreement,0.6493262895090373
+ising,original 0.50 MF (0.0),,agreement_error,0.08873157691785694
+ising,original 0.50 MF (0.0),,mean_magnetization,-0.4226186697476587
+ising,original 0.50 MF (0.0),,magnetization_tv,0.4613430901978573
+ising,original 0.50 MF (0.9),,iterations,83
+ising,original 0.50 MF (0.9),,converged,1
+ising,original 0.50 MF (0.9),,max_change,8.269568363417079e-11
+ising,original 0.50 MF (0.9),,elbo,7.202991898900596
+ising,original 0.50 MF (0.9),,reverse_kl,1.2338728897574125
+ising,original 0.50 MF (0.9),,mean_positive,0.7856780144030666
+ising,original 0.50 MF (0.9),,mae,0.30822959360499935
+ising,original 0.50 MF (0.9),,max_error,0.45098039208337215
+ising,original 0.50 MF (0.9),,agreement,0.6752167973075925
+ising,original 0.50 MF (0.9),,agreement_error,0.06284106911930165
+ising,original 0.50 MF (0.9),,mean_magnetization,0.5713560288061332
+ising,original 0.50 MF (0.9),,magnetization_tv,0.5524166032259658
+ising,original 0.50 Gibbs (positive),7,seconds,0.14818170899525285
+ising,original 0.50 Gibbs (positive),7,proposals,0
+ising,original 0.50 Gibbs (positive),7,accepted,0
+ising,original 0.50 Gibbs (positive),7,acceptance,
+ising,original 0.50 Gibbs (positive),7,switches,866
+ising,original 0.50 Gibbs (positive),7,rhat,1.0056378063524078
+ising,original 0.50 Gibbs (positive),7,ess,510.80656001202607
+ising,original 0.50 Gibbs (positive),7,agreement_rhat,1.003124276073217
+ising,original 0.50 Gibbs (positive),7,agreement_ess,1783.7450186271756
+ising,original 0.50 Gibbs (positive),7,mean_positive,0.4753240740740741
+ising,original 0.50 Gibbs (positive),7,mae,0.006660152433253057
+ising,original 0.50 Gibbs (positive),7,max_error,0.013043174967585225
+ising,original 0.50 Gibbs (positive),7,agreement,0.7321875
+ising,original 0.50 Gibbs (positive),7,agreement_error,0.005870366426894202
+ising,original 0.50 Gibbs (positive),7,mean_magnetization,-0.04935185185185176
+ising,original 0.50 Gibbs (positive),7,magnetization_tv,0.022890016317507283
+ising,original 0.50 Flip (positive),7,seconds,0.14988991699647158
+ising,original 0.50 Flip (positive),7,proposals,580
+ising,original 0.50 Flip (positive),7,accepted,217
+ising,original 0.50 Flip (positive),7,acceptance,0.3741379310344828
+ising,original 0.50 Flip (positive),7,switches,1018
+ising,original 0.50 Flip (positive),7,rhat,1.0078235823868607
+ising,original 0.50 Flip (positive),7,ess,790.4800358491768
+ising,original 0.50 Flip (positive),7,agreement_rhat,1.0011226873867916
+ising,original 0.50 Flip (positive),7,agreement_ess,2036.7310715840154
+ising,original 0.50 Flip (positive),7,mean_positive,0.47023148148148153
+ising,original 0.50 Flip (positive),7,mae,0.007216939316585773
+ising,original 0.50 Flip (positive),7,max_error,0.015334841634251861
+ising,original 0.50 Flip (positive),7,agreement,0.7330208333333333
+ising,original 0.50 Flip (positive),7,agreement_error,0.00503703309356085
+ising,original 0.50 Flip (positive),7,mean_magnetization,-0.059537037037036944
+ising,original 0.50 Flip (positive),7,magnetization_tv,0.028008976071319677
+ising,original 0.50 Gibbs (dispersed),7,seconds,0.1473668750259094
+ising,original 0.50 Gibbs (dispersed),7,proposals,0
+ising,original 0.50 Gibbs (dispersed),7,accepted,0
+ising,original 0.50 Gibbs (dispersed),7,acceptance,
+ising,original 0.50 Gibbs (dispersed),7,switches,866
+ising,original 0.50 Gibbs (dispersed),7,rhat,1.0056378063524078
+ising,original 0.50 Gibbs (dispersed),7,ess,510.80656001202607
+ising,original 0.50 Gibbs (dispersed),7,agreement_rhat,1.003124276073217
+ising,original 0.50 Gibbs (dispersed),7,agreement_ess,1783.7450186271756
+ising,original 0.50 Gibbs (dispersed),7,mean_positive,0.4753240740740741
+ising,original 0.50 Gibbs (dispersed),7,mae,0.006660152433253057
+ising,original 0.50 Gibbs (dispersed),7,max_error,0.013043174967585225
+ising,original 0.50 Gibbs (dispersed),7,agreement,0.7321875
+ising,original 0.50 Gibbs (dispersed),7,agreement_error,0.005870366426894202
+ising,original 0.50 Gibbs (dispersed),7,mean_magnetization,-0.04935185185185176
+ising,original 0.50 Gibbs (dispersed),7,magnetization_tv,0.022890016317507283
+ising,original 0.50 Flip (dispersed),7,seconds,0.15091141700395383
+ising,original 0.50 Flip (dispersed),7,proposals,580
+ising,original 0.50 Flip (dispersed),7,accepted,217
+ising,original 0.50 Flip (dispersed),7,acceptance,0.3741379310344828
+ising,original 0.50 Flip (dispersed),7,switches,1018
+ising,original 0.50 Flip (dispersed),7,rhat,1.0078235823868607
+ising,original 0.50 Flip (dispersed),7,ess,790.4800358491768
+ising,original 0.50 Flip (dispersed),7,agreement_rhat,1.0011226873867916
+ising,original 0.50 Flip (dispersed),7,agreement_ess,2036.7310715840154
+ising,original 0.50 Flip (dispersed),7,mean_positive,0.47023148148148153
+ising,original 0.50 Flip (dispersed),7,mae,0.007216939316585773
+ising,original 0.50 Flip (dispersed),7,max_error,0.015334841634251861
+ising,original 0.50 Flip (dispersed),7,agreement,0.7330208333333333
+ising,original 0.50 Flip (dispersed),7,agreement_error,0.00503703309356085
+ising,original 0.50 Flip (dispersed),7,mean_magnetization,-0.059537037037036944
+ising,original 0.50 Flip (dispersed),7,magnetization_tv,0.028008976071319677
+ising,original 0.50 Gibbs (positive),19,seconds,0.14888612501090392
+ising,original 0.50 Gibbs (positive),19,proposals,0
+ising,original 0.50 Gibbs (positive),19,accepted,0
+ising,original 0.50 Gibbs (positive),19,acceptance,
+ising,original 0.50 Gibbs (positive),19,switches,884
+ising,original 0.50 Gibbs (positive),19,rhat,1.0034292753734024
+ising,original 0.50 Gibbs (positive),19,ess,608.9997633930691
+ising,original 0.50 Gibbs (positive),19,agreement_rhat,1.0009910541955975
+ising,original 0.50 Gibbs (positive),19,agreement_ess,2222.359697714553
+ising,original 0.50 Gibbs (positive),19,mean_positive,0.4710185185185185
+ising,original 0.50 Gibbs (positive),19,mae,0.006429902279548723
+ising,original 0.50 Gibbs (positive),19,max_error,0.014393804970490587
+ising,original 0.50 Gibbs (positive),19,agreement,0.7380729166666666
+ising,original 0.50 Gibbs (positive),19,agreement_error,1.5050239772440577e-05
+ising,original 0.50 Gibbs (positive),19,mean_magnetization,-0.057962962962962994
+ising,original 0.50 Gibbs (positive),19,magnetization_tv,0.025367909578195895
+ising,original 0.50 Flip (positive),19,seconds,0.1495995419973042
+ising,original 0.50 Flip (positive),19,proposals,603
+ising,original 0.50 Flip (positive),19,accepted,205
+ising,original 0.50 Flip (positive),19,acceptance,0.33996683250414594
+ising,original 0.50 Flip (positive),19,switches,1039
+ising,original 0.50 Flip (positive),19,rhat,1.0032677943772128
+ising,original 0.50 Flip (positive),19,ess,886.6434509976182
+ising,original 0.50 Flip (positive),19,agreement_rhat,1.0005764954630199
+ising,original 0.50 Flip (positive),19,agreement_ess,2064.473822781782
+ising,original 0.50 Flip (positive),19,mean_positive,0.49249999999999994
+ising,original 0.50 Flip (positive),19,mae,0.015051579201932749
+ising,original 0.50 Flip (positive),19,max_error,0.025852369103345596
+ising,original 0.50 Flip (positive),19,agreement,0.7385243055555555
+ising,original 0.50 Flip (positive),19,agreement_error,0.000466439128661289
+ising,original 0.50 Flip (positive),19,mean_magnetization,-0.015000000000000124
+ising,original 0.50 Flip (positive),19,magnetization_tv,0.02489916706359059
+ising,original 0.50 Gibbs (dispersed),19,seconds,0.14714504100265913
+ising,original 0.50 Gibbs (dispersed),19,proposals,0
+ising,original 0.50 Gibbs (dispersed),19,accepted,0
+ising,original 0.50 Gibbs (dispersed),19,acceptance,
+ising,original 0.50 Gibbs (dispersed),19,switches,884
+ising,original 0.50 Gibbs (dispersed),19,rhat,1.0034292753734024
+ising,original 0.50 Gibbs (dispersed),19,ess,608.9997633930691
+ising,original 0.50 Gibbs (dispersed),19,agreement_rhat,1.0009910541955975
+ising,original 0.50 Gibbs (dispersed),19,agreement_ess,2222.359697714553
+ising,original 0.50 Gibbs (dispersed),19,mean_positive,0.4710185185185185
+ising,original 0.50 Gibbs (dispersed),19,mae,0.006429902279548723
+ising,original 0.50 Gibbs (dispersed),19,max_error,0.014393804970490587
+ising,original 0.50 Gibbs (dispersed),19,agreement,0.7380729166666666
+ising,original 0.50 Gibbs (dispersed),19,agreement_error,1.5050239772440577e-05
+ising,original 0.50 Gibbs (dispersed),19,mean_magnetization,-0.057962962962962994
+ising,original 0.50 Gibbs (dispersed),19,magnetization_tv,0.025367909578195895
+ising,original 0.50 Flip (dispersed),19,seconds,0.1514938749896828
+ising,original 0.50 Flip (dispersed),19,proposals,603
+ising,original 0.50 Flip (dispersed),19,accepted,206
+ising,original 0.50 Flip (dispersed),19,acceptance,0.3416252072968491
+ising,original 0.50 Flip (dispersed),19,switches,1039
+ising,original 0.50 Flip (dispersed),19,rhat,1.0032677943772128
+ising,original 0.50 Flip (dispersed),19,ess,886.6434509976182
+ising,original 0.50 Flip (dispersed),19,agreement_rhat,1.0005764954630199
+ising,original 0.50 Flip (dispersed),19,agreement_ess,2064.473822781782
+ising,original 0.50 Flip (dispersed),19,mean_positive,0.49249999999999994
+ising,original 0.50 Flip (dispersed),19,mae,0.015051579201932749
+ising,original 0.50 Flip (dispersed),19,max_error,0.025852369103345596
+ising,original 0.50 Flip (dispersed),19,agreement,0.7385243055555555
+ising,original 0.50 Flip (dispersed),19,agreement_error,0.000466439128661289
+ising,original 0.50 Flip (dispersed),19,mean_magnetization,-0.015000000000000124
+ising,original 0.50 Flip (dispersed),19,magnetization_tv,0.02489916706359059
+ising,original 0.50 Gibbs (positive),41,seconds,0.14842716697603464
+ising,original 0.50 Gibbs (positive),41,proposals,0
+ising,original 0.50 Gibbs (positive),41,accepted,0
+ising,original 0.50 Gibbs (positive),41,acceptance,
+ising,original 0.50 Gibbs (positive),41,switches,885
+ising,original 0.50 Gibbs (positive),41,rhat,1.0061463392324732
+ising,original 0.50 Gibbs (positive),41,ess,667.6556315907127
+ising,original 0.50 Gibbs (positive),41,agreement_rhat,1.000402248856656
+ising,original 0.50 Gibbs (positive),41,agreement_ess,2507.804279120723
+ising,original 0.50 Gibbs (positive),41,mean_positive,0.4716898148148148
+ising,original 0.50 Gibbs (positive),41,mae,0.0057586059832524395
+ising,original 0.50 Gibbs (positive),41,max_error,0.011696911868567528
+ising,original 0.50 Gibbs (positive),41,agreement,0.73359375
+ising,original 0.50 Gibbs (positive),41,agreement_error,0.004464116426894149
+ising,original 0.50 Gibbs (positive),41,mean_magnetization,-0.056620370370370376
+ising,original 0.50 Gibbs (positive),41,magnetization_tv,0.022704890997626757
+ising,original 0.50 Flip (positive),41,seconds,0.14926674999878742
+ising,original 0.50 Flip (positive),41,proposals,563
+ising,original 0.50 Flip (positive),41,accepted,200
+ising,original 0.50 Flip (positive),41,acceptance,0.3552397868561279
+ising,original 0.50 Flip (positive),41,switches,1028
+ising,original 0.50 Flip (positive),41,rhat,1.0024013262354576
+ising,original 0.50 Flip (positive),41,ess,990.9072366589296
+ising,original 0.50 Flip (positive),41,agreement_rhat,1.0000621810716759
+ising,original 0.50 Flip (positive),41,agreement_ess,2493.2816705608516
+ising,original 0.50 Flip (positive),41,mean_positive,0.4656481481481481
+ising,original 0.50 Flip (positive),41,mae,0.011800272649919112
+ising,original 0.50 Flip (positive),41,max_error,0.019613578535234155
+ising,original 0.50 Flip (positive),41,agreement,0.7310069444444444
+ising,original 0.50 Flip (positive),41,agreement_error,0.0070509219824498315
+ising,original 0.50 Flip (positive),41,mean_magnetization,-0.06870370370370382
+ising,original 0.50 Flip (positive),41,magnetization_tv,0.023949659049138906
+ising,original 0.50 Gibbs (dispersed),41,seconds,0.14631187499617226
+ising,original 0.50 Gibbs (dispersed),41,proposals,0
+ising,original 0.50 Gibbs (dispersed),41,accepted,0
+ising,original 0.50 Gibbs (dispersed),41,acceptance,
+ising,original 0.50 Gibbs (dispersed),41,switches,885
+ising,original 0.50 Gibbs (dispersed),41,rhat,1.0061463392324732
+ising,original 0.50 Gibbs (dispersed),41,ess,667.6556315907127
+ising,original 0.50 Gibbs (dispersed),41,agreement_rhat,1.000402248856656
+ising,original 0.50 Gibbs (dispersed),41,agreement_ess,2507.804279120723
+ising,original 0.50 Gibbs (dispersed),41,mean_positive,0.4716898148148148
+ising,original 0.50 Gibbs (dispersed),41,mae,0.0057586059832524395
+ising,original 0.50 Gibbs (dispersed),41,max_error,0.011696911868567528
+ising,original 0.50 Gibbs (dispersed),41,agreement,0.73359375
+ising,original 0.50 Gibbs (dispersed),41,agreement_error,0.004464116426894149
+ising,original 0.50 Gibbs (dispersed),41,mean_magnetization,-0.056620370370370376
+ising,original 0.50 Gibbs (dispersed),41,magnetization_tv,0.022704890997626757
+ising,original 0.50 Flip (dispersed),41,seconds,0.15129637499921955
+ising,original 0.50 Flip (dispersed),41,proposals,563
+ising,original 0.50 Flip (dispersed),41,accepted,200
+ising,original 0.50 Flip (dispersed),41,acceptance,0.3552397868561279
+ising,original 0.50 Flip (dispersed),41,switches,1028
+ising,original 0.50 Flip (dispersed),41,rhat,1.0024013262354576
+ising,original 0.50 Flip (dispersed),41,ess,990.9072366589296
+ising,original 0.50 Flip (dispersed),41,agreement_rhat,1.0000621810716759
+ising,original 0.50 Flip (dispersed),41,agreement_ess,2493.2816705608516
+ising,original 0.50 Flip (dispersed),41,mean_positive,0.4656481481481481
+ising,original 0.50 Flip (dispersed),41,mae,0.011800272649919112
+ising,original 0.50 Flip (dispersed),41,max_error,0.019613578535234155
+ising,original 0.50 Flip (dispersed),41,agreement,0.7310069444444444
+ising,original 0.50 Flip (dispersed),41,agreement_error,0.0070509219824498315
+ising,original 0.50 Flip (dispersed),41,mean_magnetization,-0.06870370370370382
+ising,original 0.50 Flip (dispersed),41,magnetization_tv,0.023949659049138906
+ising,zero 0.85 Exact,,log_z,11.131737897024337
+ising,zero 0.85 Exact,,mean_positive,0.4999999999999998
+ising,zero 0.85 Exact,,mae,0.0
+ising,zero 0.85 Exact,,max_error,0.0
+ising,zero 0.85 Exact,,agreement,0.9521100782013907
+ising,zero 0.85 Exact,,agreement_error,0.0
+ising,zero 0.85 Exact,,mean_magnetization,-4.440892098500626e-16
+ising,zero 0.85 Exact,,magnetization_tv,0.0
+ising,zero 0.85 BP,,converged,1
+ising,zero 0.85 BP,,iterations,1
+ising,zero 0.85 BP,,residual,0.0
+ising,zero 0.85 BP,,mean_positive,0.5
+ising,zero 0.85 BP,,mae,1.8503717077085943e-16
+ising,zero 0.85 BP,,max_error,2.220446049250313e-16
+ising,zero 0.85 BP,,agreement,
+ising,zero 0.85 BP,,agreement_error,
+ising,zero 0.85 BP,,mean_magnetization,0.0
+ising,zero 0.85 BP,,magnetization_tv,
+ising,zero 0.85 MF (-0.9),,iterations,8
+ising,zero 0.85 MF (-0.9),,converged,1
+ising,zero 0.85 MF (-0.9),,max_change,3.271938275872799e-12
+ising,zero 0.85 MF (-0.9),,elbo,10.362978949869982
+ising,zero 0.85 MF (-0.9),,reverse_kl,0.768758947154355
+ising,zero 0.85 MF (-0.9),,mean_positive,0.018633210653385326
+ising,zero 0.85 MF (-0.9),,mae,0.4813667893466145
+ising,zero 0.85 MF (-0.9),,max_error,0.4987655657059869
+ising,zero 0.85 MF (-0.9),,agreement,0.9696460419623281
+ising,zero 0.85 MF (-0.9),,agreement_error,0.017535963760937356
+ising,zero 0.85 MF (-0.9),,mean_magnetization,-0.9627335786932294
+ising,zero 0.85 MF (-0.9),,magnetization_tv,0.5327089903544916
+ising,zero 0.85 MF (0.0),,iterations,1
+ising,zero 0.85 MF (0.0),,converged,1
+ising,zero 0.85 MF (0.0),,max_change,0.0
+ising,zero 0.85 MF (0.0),,elbo,6.238324625039508
+ising,zero 0.85 MF (0.0),,reverse_kl,4.893413271984829
+ising,zero 0.85 MF (0.0),,mean_positive,0.5
+ising,zero 0.85 MF (0.0),,mae,1.8503717077085943e-16
+ising,zero 0.85 MF (0.0),,max_error,2.220446049250313e-16
+ising,zero 0.85 MF (0.0),,agreement,0.5
+ising,zero 0.85 MF (0.0),,agreement_error,0.4521100782013907
+ising,zero 0.85 MF (0.0),,mean_magnetization,0.0
+ising,zero 0.85 MF (0.0),,magnetization_tv,0.8739200914646751
+ising,zero 0.85 MF (0.9),,iterations,8
+ising,zero 0.85 MF (0.9),,converged,1
+ising,zero 0.85 MF (0.9),,max_change,3.271938275872799e-12
+ising,zero 0.85 MF (0.9),,elbo,10.362978949869982
+ising,zero 0.85 MF (0.9),,reverse_kl,0.768758947154355
+ising,zero 0.85 MF (0.9),,mean_positive,0.9813667893466148
+ising,zero 0.85 MF (0.9),,mae,0.48136678934661487
+ising,zero 0.85 MF (0.9),,max_error,0.49876556570598723
+ising,zero 0.85 MF (0.9),,agreement,0.9696460419623281
+ising,zero 0.85 MF (0.9),,agreement_error,0.017535963760937356
+ising,zero 0.85 MF (0.9),,mean_magnetization,0.9627335786932296
+ising,zero 0.85 MF (0.9),,magnetization_tv,0.5327089903544916
+ising,zero 0.85 Gibbs (positive),7,seconds,0.14810604200465605
+ising,zero 0.85 Gibbs (positive),7,proposals,0
+ising,zero 0.85 Gibbs (positive),7,accepted,0
+ising,zero 0.85 Gibbs (positive),7,acceptance,
+ising,zero 0.85 Gibbs (positive),7,switches,61
+ising,zero 0.85 Gibbs (positive),7,rhat,1.062021559041822
+ising,zero 0.85 Gibbs (positive),7,ess,57.120741690131595
+ising,zero 0.85 Gibbs (positive),7,agreement_rhat,1.0019691031365165
+ising,zero 0.85 Gibbs (positive),7,agreement_ess,1587.903316738912
+ising,zero 0.85 Gibbs (positive),7,mean_positive,0.5436805555555556
+ising,zero 0.85 Gibbs (positive),7,mae,0.04368055555555575
+ising,zero 0.85 Gibbs (positive),7,max_error,0.04687500000000017
+ising,zero 0.85 Gibbs (positive),7,agreement,0.9475
+ising,zero 0.85 Gibbs (positive),7,agreement_error,0.004610078201390699
+ising,zero 0.85 Gibbs (positive),7,mean_magnetization,0.08736111111111122
+ising,zero 0.85 Gibbs (positive),7,magnetization_tv,0.04876463243591434
+ising,zero 0.85 Flip (positive),7,seconds,0.14966008299961686
+ising,zero 0.85 Flip (positive),7,proposals,580
+ising,zero 0.85 Flip (positive),7,accepted,580
+ising,zero 0.85 Flip (positive),7,acceptance,1.0
+ising,zero 0.85 Flip (positive),7,switches,512
+ising,zero 0.85 Flip (positive),7,rhat,1.0056967299613513
+ising,zero 0.85 Flip (positive),7,ess,506.5570256726494
+ising,zero 0.85 Flip (positive),7,agreement_rhat,1.0016404634331768
+ising,zero 0.85 Flip (positive),7,agreement_ess,1868.091720110372
+ising,zero 0.85 Flip (positive),7,mean_positive,0.49671296296296297
+ising,zero 0.85 Flip (positive),7,mae,0.0033796296296294795
+ising,zero 0.85 Flip (positive),7,max_error,0.0058333333333331905
+ising,zero 0.85 Flip (positive),7,agreement,0.9503645833333333
+ising,zero 0.85 Flip (positive),7,agreement_error,0.0017454948680574178
+ising,zero 0.85 Flip (positive),7,mean_magnetization,-0.0065740740740740655
+ising,zero 0.85 Flip (positive),7,magnetization_tv,0.01046496167526798
+ising,zero 0.85 Gibbs (dispersed),7,seconds,0.1460427500132937
+ising,zero 0.85 Gibbs (dispersed),7,proposals,0
+ising,zero 0.85 Gibbs (dispersed),7,accepted,0
+ising,zero 0.85 Gibbs (dispersed),7,acceptance,
+ising,zero 0.85 Gibbs (dispersed),7,switches,61
+ising,zero 0.85 Gibbs (dispersed),7,rhat,1.062021559041822
+ising,zero 0.85 Gibbs (dispersed),7,ess,57.120741690131595
+ising,zero 0.85 Gibbs (dispersed),7,agreement_rhat,1.0019691031365165
+ising,zero 0.85 Gibbs (dispersed),7,agreement_ess,1587.903316738912
+ising,zero 0.85 Gibbs (dispersed),7,mean_positive,0.5436805555555556
+ising,zero 0.85 Gibbs (dispersed),7,mae,0.04368055555555575
+ising,zero 0.85 Gibbs (dispersed),7,max_error,0.04687500000000017
+ising,zero 0.85 Gibbs (dispersed),7,agreement,0.9475
+ising,zero 0.85 Gibbs (dispersed),7,agreement_error,0.004610078201390699
+ising,zero 0.85 Gibbs (dispersed),7,mean_magnetization,0.08736111111111122
+ising,zero 0.85 Gibbs (dispersed),7,magnetization_tv,0.04876463243591434
+ising,zero 0.85 Flip (dispersed),7,seconds,0.1496767920034472
+ising,zero 0.85 Flip (dispersed),7,proposals,580
+ising,zero 0.85 Flip (dispersed),7,accepted,580
+ising,zero 0.85 Flip (dispersed),7,acceptance,1.0
+ising,zero 0.85 Flip (dispersed),7,switches,512
+ising,zero 0.85 Flip (dispersed),7,rhat,1.0056967299613513
+ising,zero 0.85 Flip (dispersed),7,ess,506.5570256726494
+ising,zero 0.85 Flip (dispersed),7,agreement_rhat,1.0016404634331768
+ising,zero 0.85 Flip (dispersed),7,agreement_ess,1868.091720110372
+ising,zero 0.85 Flip (dispersed),7,mean_positive,0.49671296296296297
+ising,zero 0.85 Flip (dispersed),7,mae,0.0033796296296294795
+ising,zero 0.85 Flip (dispersed),7,max_error,0.0058333333333331905
+ising,zero 0.85 Flip (dispersed),7,agreement,0.9503645833333333
+ising,zero 0.85 Flip (dispersed),7,agreement_error,0.0017454948680574178
+ising,zero 0.85 Flip (dispersed),7,mean_magnetization,-0.0065740740740740655
+ising,zero 0.85 Flip (dispersed),7,magnetization_tv,0.01046496167526798
+ising,zero 0.85 Gibbs (positive),19,seconds,0.14593954200972803
+ising,zero 0.85 Gibbs (positive),19,proposals,0
+ising,zero 0.85 Gibbs (positive),19,accepted,0
+ising,zero 0.85 Gibbs (positive),19,acceptance,
+ising,zero 0.85 Gibbs (positive),19,switches,78
+ising,zero 0.85 Gibbs (positive),19,rhat,1.0847038431090175
+ising,zero 0.85 Gibbs (positive),19,ess,42.2728473900824
+ising,zero 0.85 Gibbs (positive),19,agreement_rhat,1.000891262253715
+ising,zero 0.85 Gibbs (positive),19,agreement_ess,1679.664403613904
+ising,zero 0.85 Gibbs (positive),19,mean_positive,0.520162037037037
+ising,zero 0.85 Gibbs (positive),19,mae,0.020162037037037204
+ising,zero 0.85 Gibbs (positive),19,max_error,0.024791666666666823
+ising,zero 0.85 Gibbs (positive),19,agreement,0.9503298611111111
+ising,zero 0.85 Gibbs (positive),19,agreement_error,0.0017802170902796455
+ising,zero 0.85 Gibbs (positive),19,mean_magnetization,0.04032407407407401
+ising,zero 0.85 Gibbs (positive),19,magnetization_tv,0.024650332230332778
+ising,zero 0.85 Flip (positive),19,seconds,0.14986450001015328
+ising,zero 0.85 Flip (positive),19,proposals,603
+ising,zero 0.85 Flip (positive),19,accepted,603
+ising,zero 0.85 Flip (positive),19,acceptance,1.0
+ising,zero 0.85 Flip (positive),19,switches,563
+ising,zero 0.85 Flip (positive),19,rhat,1.0133707814895103
+ising,zero 0.85 Flip (positive),19,ess,476.8363431515788
+ising,zero 0.85 Flip (positive),19,agreement_rhat,1.0019900543239804
+ising,zero 0.85 Flip (positive),19,agreement_ess,1548.5182769617431
+ising,zero 0.85 Flip (positive),19,mean_positive,0.49745370370370373
+ising,zero 0.85 Flip (positive),19,mae,0.002916666666666592
+ising,zero 0.85 Flip (positive),19,max_error,0.006249999999999811
+ising,zero 0.85 Flip (positive),19,agreement,0.9524826388888887
+ising,zero 0.85 Flip (positive),19,agreement_error,0.00037256068749802473
+ising,zero 0.85 Flip (positive),19,mean_magnetization,-0.0050925925925925375
+ising,zero 0.85 Flip (positive),19,magnetization_tv,0.01116435025907727
+ising,zero 0.85 Gibbs (dispersed),19,seconds,0.14578866699594073
+ising,zero 0.85 Gibbs (dispersed),19,proposals,0
+ising,zero 0.85 Gibbs (dispersed),19,accepted,0
+ising,zero 0.85 Gibbs (dispersed),19,acceptance,
+ising,zero 0.85 Gibbs (dispersed),19,switches,78
+ising,zero 0.85 Gibbs (dispersed),19,rhat,1.0847038431090175
+ising,zero 0.85 Gibbs (dispersed),19,ess,42.2728473900824
+ising,zero 0.85 Gibbs (dispersed),19,agreement_rhat,1.000891262253715
+ising,zero 0.85 Gibbs (dispersed),19,agreement_ess,1679.664403613904
+ising,zero 0.85 Gibbs (dispersed),19,mean_positive,0.520162037037037
+ising,zero 0.85 Gibbs (dispersed),19,mae,0.020162037037037204
+ising,zero 0.85 Gibbs (dispersed),19,max_error,0.024791666666666823
+ising,zero 0.85 Gibbs (dispersed),19,agreement,0.9503298611111111
+ising,zero 0.85 Gibbs (dispersed),19,agreement_error,0.0017802170902796455
+ising,zero 0.85 Gibbs (dispersed),19,mean_magnetization,0.04032407407407401
+ising,zero 0.85 Gibbs (dispersed),19,magnetization_tv,0.024650332230332778
+ising,zero 0.85 Flip (dispersed),19,seconds,0.15144733298802748
+ising,zero 0.85 Flip (dispersed),19,proposals,603
+ising,zero 0.85 Flip (dispersed),19,accepted,603
+ising,zero 0.85 Flip (dispersed),19,acceptance,1.0
+ising,zero 0.85 Flip (dispersed),19,switches,563
+ising,zero 0.85 Flip (dispersed),19,rhat,1.0133707814895103
+ising,zero 0.85 Flip (dispersed),19,ess,476.8363431515788
+ising,zero 0.85 Flip (dispersed),19,agreement_rhat,1.0019900543239804
+ising,zero 0.85 Flip (dispersed),19,agreement_ess,1548.5182769617431
+ising,zero 0.85 Flip (dispersed),19,mean_positive,0.49745370370370373
+ising,zero 0.85 Flip (dispersed),19,mae,0.002916666666666592
+ising,zero 0.85 Flip (dispersed),19,max_error,0.006249999999999811
+ising,zero 0.85 Flip (dispersed),19,agreement,0.9524826388888887
+ising,zero 0.85 Flip (dispersed),19,agreement_error,0.00037256068749802473
+ising,zero 0.85 Flip (dispersed),19,mean_magnetization,-0.0050925925925925375
+ising,zero 0.85 Flip (dispersed),19,magnetization_tv,0.01116435025907727
+ising,zero 0.85 Gibbs (positive),41,seconds,0.14779495800030418
+ising,zero 0.85 Gibbs (positive),41,proposals,0
+ising,zero 0.85 Gibbs (positive),41,accepted,0
+ising,zero 0.85 Gibbs (positive),41,acceptance,
+ising,zero 0.85 Gibbs (positive),41,switches,56
+ising,zero 0.85 Gibbs (positive),41,rhat,1.116678320472834
+ising,zero 0.85 Gibbs (positive),41,ess,20.212998724036282
+ising,zero 0.85 Gibbs (positive),41,agreement_rhat,0.9999230306707005
+ising,zero 0.85 Gibbs (positive),41,agreement_ess,1851.4659296694806
+ising,zero 0.85 Gibbs (positive),41,mean_positive,0.4622916666666666
+ising,zero 0.85 Gibbs (positive),41,mae,0.03770833333333315
+ising,zero 0.85 Gibbs (positive),41,max_error,0.041041666666666476
+ising,zero 0.85 Gibbs (positive),41,agreement,0.950954861111111
+ising,zero 0.85 Gibbs (positive),41,agreement_error,0.0011552170902796588
+ising,zero 0.85 Gibbs (positive),41,mean_magnetization,-0.0754166666666668
+ising,zero 0.85 Gibbs (positive),41,magnetization_tv,0.04275700226724284
+ising,zero 0.85 Flip (positive),41,seconds,0.15081774999271147
+ising,zero 0.85 Flip (positive),41,proposals,563
+ising,zero 0.85 Flip (positive),41,accepted,563
+ising,zero 0.85 Flip (positive),41,acceptance,1.0
+ising,zero 0.85 Flip (positive),41,switches,519
+ising,zero 0.85 Flip (positive),41,rhat,1.0036653936620967
+ising,zero 0.85 Flip (positive),41,ess,606.0082903702429
+ising,zero 0.85 Flip (positive),41,agreement_rhat,0.9995322766821348
+ising,zero 0.85 Flip (positive),41,agreement_ess,1894.0396464596288
+ising,zero 0.85 Flip (positive),41,mean_positive,0.4866203703703704
+ising,zero 0.85 Flip (positive),41,mae,0.013379629629629445
+ising,zero 0.85 Flip (positive),41,max_error,0.018958333333333188
+ising,zero 0.85 Flip (positive),41,agreement,0.9519965277777779
+ising,zero 0.85 Flip (positive),41,agreement_error,0.0001135504236128293
+ising,zero 0.85 Flip (positive),41,mean_magnetization,-0.02675925925925915
+ising,zero 0.85 Flip (positive),41,magnetization_tv,0.021041666666666646
+ising,zero 0.85 Gibbs (dispersed),41,seconds,0.14654079198953696
+ising,zero 0.85 Gibbs (dispersed),41,proposals,0
+ising,zero 0.85 Gibbs (dispersed),41,accepted,0
+ising,zero 0.85 Gibbs (dispersed),41,acceptance,
+ising,zero 0.85 Gibbs (dispersed),41,switches,56
+ising,zero 0.85 Gibbs (dispersed),41,rhat,1.116678320472834
+ising,zero 0.85 Gibbs (dispersed),41,ess,20.212998724036282
+ising,zero 0.85 Gibbs (dispersed),41,agreement_rhat,0.9999230306707005
+ising,zero 0.85 Gibbs (dispersed),41,agreement_ess,1851.4659296694806
+ising,zero 0.85 Gibbs (dispersed),41,mean_positive,0.4622916666666666
+ising,zero 0.85 Gibbs (dispersed),41,mae,0.03770833333333315
+ising,zero 0.85 Gibbs (dispersed),41,max_error,0.041041666666666476
+ising,zero 0.85 Gibbs (dispersed),41,agreement,0.950954861111111
+ising,zero 0.85 Gibbs (dispersed),41,agreement_error,0.0011552170902796588
+ising,zero 0.85 Gibbs (dispersed),41,mean_magnetization,-0.0754166666666668
+ising,zero 0.85 Gibbs (dispersed),41,magnetization_tv,0.04275700226724284
+ising,zero 0.85 Flip (dispersed),41,seconds,0.15059841598849744
+ising,zero 0.85 Flip (dispersed),41,proposals,563
+ising,zero 0.85 Flip (dispersed),41,accepted,563
+ising,zero 0.85 Flip (dispersed),41,acceptance,1.0
+ising,zero 0.85 Flip (dispersed),41,switches,519
+ising,zero 0.85 Flip (dispersed),41,rhat,1.0036653936620967
+ising,zero 0.85 Flip (dispersed),41,ess,606.0082903702429
+ising,zero 0.85 Flip (dispersed),41,agreement_rhat,0.9995322766821348
+ising,zero 0.85 Flip (dispersed),41,agreement_ess,1894.0396464596288
+ising,zero 0.85 Flip (dispersed),41,mean_positive,0.4866203703703704
+ising,zero 0.85 Flip (dispersed),41,mae,0.013379629629629445
+ising,zero 0.85 Flip (dispersed),41,max_error,0.018958333333333188
+ising,zero 0.85 Flip (dispersed),41,agreement,0.9519965277777779
+ising,zero 0.85 Flip (dispersed),41,agreement_error,0.0001135504236128293
+ising,zero 0.85 Flip (dispersed),41,mean_magnetization,-0.02675925925925915
+ising,zero 0.85 Flip (dispersed),41,magnetization_tv,0.021041666666666646
+ising,original 0.85 Exact,,log_z,11.27075044689986
+ising,original 0.85 Exact,,mean_positive,0.5006438610376672
+ising,original 0.85 Exact,,mae,0.0
+ising,original 0.85 Exact,,max_error,0.0
+ising,original 0.85 Exact,,agreement,0.9225844537262771
+ising,original 0.85 Exact,,agreement_error,0.0
+ising,original 0.85 Exact,,mean_magnetization,0.001287722075334452
+ising,original 0.85 Exact,,magnetization_tv,0.0
+ising,original 0.85 BP,,converged,1
+ising,original 0.85 BP,,iterations,137
+ising,original 0.85 BP,,residual,9.665546141235382e-11
+ising,original 0.85 BP,,mean_positive,0.12149177505632491
+ising,original 0.85 BP,,mae,0.3791520859813422
+ising,original 0.85 BP,,max_error,0.43164831853353297
+ising,original 0.85 BP,,agreement,
+ising,original 0.85 BP,,agreement_error,
+ising,original 0.85 BP,,mean_magnetization,-0.7570164498873502
+ising,original 0.85 BP,,magnetization_tv,
+ising,original 0.85 MF (-0.9),,iterations,11
+ising,original 0.85 MF (-0.9),,converged,1
+ising,original 0.85 MF (-0.9),,max_change,1.228828150345862e-11
+ising,original 0.85 MF (-0.9),,elbo,10.40092249355486
+ising,original 0.85 MF (-0.9),,reverse_kl,0.8698279533450002
+ising,original 0.85 MF (-0.9),,mean_positive,0.029918123064908167
+ising,original 0.85 MF (-0.9),,mae,0.47072573797275896
+ising,original 0.85 MF (-0.9),,max_error,0.5368674016658446
+ising,original 0.85 MF (-0.9),,agreement,0.9509044177931474
+ising,original 0.85 MF (-0.9),,agreement_error,0.028319964066870318
+ising,original 0.85 MF (-0.9),,mean_magnetization,-0.9401637538701837
+ising,original 0.85 MF (-0.9),,magnetization_tv,0.5707793905265023
+ising,original 0.85 MF (0.0),,iterations,11
+ising,original 0.85 MF (0.0),,converged,1
+ising,original 0.85 MF (0.0),,max_change,2.636002527367509e-12
+ising,original 0.85 MF (0.0),,elbo,10.416054336703027
+ising,original 0.85 MF (0.0),,reverse_kl,0.8546961101968336
+ising,original 0.85 MF (0.0),,mean_positive,0.9803636781824411
+ising,original 0.85 MF (0.0),,mae,0.4797198171447738
+ising,original 0.85 MF (0.0),,max_error,0.5277286499456477
+ising,original 0.85 MF (0.0),,agreement,0.9654501912732221
+ising,original 0.85 MF (0.0),,agreement_error,0.042865737546945004
+ising,original 0.85 MF (0.0),,mean_magnetization,0.9607273563648822
+ising,original 0.85 MF (0.0),,magnetization_tv,0.5709205844419732
+ising,original 0.85 MF (0.9),,iterations,8
+ising,original 0.85 MF (0.9),,converged,1
+ising,original 0.85 MF (0.9),,max_change,3.982481011632899e-11
+ising,original 0.85 MF (0.9),,elbo,10.416054336703027
+ising,original 0.85 MF (0.9),,reverse_kl,0.8546961101968336
+ising,original 0.85 MF (0.9),,mean_positive,0.9803636781823513
+ising,original 0.85 MF (0.9),,mae,0.4797198171446842
+ising,original 0.85 MF (0.9),,max_error,0.52772864994564
+ising,original 0.85 MF (0.9),,agreement,0.9654501912730717
+ising,original 0.85 MF (0.9),,agreement_error,0.04286573754679468
+ising,original 0.85 MF (0.9),,mean_magnetization,0.9607273563647025
+ising,original 0.85 MF (0.9),,magnetization_tv,0.570920584441862
+ising,original 0.85 Gibbs (positive),7,seconds,0.16626554197864607
+ising,original 0.85 Gibbs (positive),7,proposals,0
+ising,original 0.85 Gibbs (positive),7,accepted,0
+ising,original 0.85 Gibbs (positive),7,acceptance,
+ising,original 0.85 Gibbs (positive),7,switches,130
+ising,original 0.85 Gibbs (positive),7,rhat,1.049725779777384
+ising,original 0.85 Gibbs (positive),7,ess,53.407666269896886
+ising,original 0.85 Gibbs (positive),7,agreement_rhat,1.001210532394274
+ising,original 0.85 Gibbs (positive),7,agreement_ess,1047.2479969301476
+ising,original 0.85 Gibbs (positive),7,mean_positive,0.5048611111111111
+ising,original 0.85 Gibbs (positive),7,mae,0.004477224989215618
+ising,original 0.85 Gibbs (positive),7,max_error,0.009743732705866148
+ising,original 0.85 Gibbs (positive),7,agreement,0.9189930555555554
+ising,original 0.85 Gibbs (positive),7,agreement_error,0.003591398170721627
+ising,original 0.85 Gibbs (positive),7,mean_magnetization,0.009722222222222188
+ising,original 0.85 Gibbs (positive),7,magnetization_tv,0.012180197530654857
+ising,original 0.85 Flip (positive),7,seconds,0.16496041699429043
+ising,original 0.85 Flip (positive),7,proposals,580
+ising,original 0.85 Flip (positive),7,accepted,439
+ising,original 0.85 Flip (positive),7,acceptance,0.756896551724138
+ising,original 0.85 Flip (positive),7,switches,485
+ising,original 0.85 Flip (positive),7,rhat,1.0075689446250369
+ising,original 0.85 Flip (positive),7,ess,470.0846545140449
+ising,original 0.85 Flip (positive),7,agreement_rhat,1.0018900815610174
+ising,original 0.85 Flip (positive),7,agreement_ess,995.1045935737858
+ising,original 0.85 Flip (positive),7,mean_positive,0.5085879629629629
+ising,original 0.85 Flip (positive),7,mae,0.00794410192529584
+ising,original 0.85 Flip (positive),7,max_error,0.014101013029943987
+ising,original 0.85 Flip (positive),7,agreement,0.9188541666666666
+ising,original 0.85 Flip (positive),7,agreement_error,0.0037302870596104265
+ising,original 0.85 Flip (positive),7,mean_magnetization,0.017175925925925872
+ising,original 0.85 Flip (positive),7,magnetization_tv,0.016156119159106717
+ising,original 0.85 Gibbs (dispersed),7,seconds,0.14896666698041372
+ising,original 0.85 Gibbs (dispersed),7,proposals,0
+ising,original 0.85 Gibbs (dispersed),7,accepted,0
+ising,original 0.85 Gibbs (dispersed),7,acceptance,
+ising,original 0.85 Gibbs (dispersed),7,switches,130
+ising,original 0.85 Gibbs (dispersed),7,rhat,1.049725779777384
+ising,original 0.85 Gibbs (dispersed),7,ess,53.407666269896886
+ising,original 0.85 Gibbs (dispersed),7,agreement_rhat,1.001210532394274
+ising,original 0.85 Gibbs (dispersed),7,agreement_ess,1047.2479969301476
+ising,original 0.85 Gibbs (dispersed),7,mean_positive,0.5048611111111111
+ising,original 0.85 Gibbs (dispersed),7,mae,0.004477224989215618
+ising,original 0.85 Gibbs (dispersed),7,max_error,0.009743732705866148
+ising,original 0.85 Gibbs (dispersed),7,agreement,0.9189930555555554
+ising,original 0.85 Gibbs (dispersed),7,agreement_error,0.003591398170721627
+ising,original 0.85 Gibbs (dispersed),7,mean_magnetization,0.009722222222222188
+ising,original 0.85 Gibbs (dispersed),7,magnetization_tv,0.012180197530654857
+ising,original 0.85 Flip (dispersed),7,seconds,0.15090012500877492
+ising,original 0.85 Flip (dispersed),7,proposals,580
+ising,original 0.85 Flip (dispersed),7,accepted,440
+ising,original 0.85 Flip (dispersed),7,acceptance,0.7586206896551724
+ising,original 0.85 Flip (dispersed),7,switches,485
+ising,original 0.85 Flip (dispersed),7,rhat,1.0075689446250369
+ising,original 0.85 Flip (dispersed),7,ess,470.0846545140449
+ising,original 0.85 Flip (dispersed),7,agreement_rhat,1.0018900815610174
+ising,original 0.85 Flip (dispersed),7,agreement_ess,995.1045935737858
+ising,original 0.85 Flip (dispersed),7,mean_positive,0.5085879629629629
+ising,original 0.85 Flip (dispersed),7,mae,0.00794410192529584
+ising,original 0.85 Flip (dispersed),7,max_error,0.014101013029943987
+ising,original 0.85 Flip (dispersed),7,agreement,0.9188541666666666
+ising,original 0.85 Flip (dispersed),7,agreement_error,0.0037302870596104265
+ising,original 0.85 Flip (dispersed),7,mean_magnetization,0.017175925925925872
+ising,original 0.85 Flip (dispersed),7,magnetization_tv,0.016156119159106717
+ising,original 0.85 Gibbs (positive),19,seconds,0.1464640419872012
+ising,original 0.85 Gibbs (positive),19,proposals,0
+ising,original 0.85 Gibbs (positive),19,accepted,0
+ising,original 0.85 Gibbs (positive),19,acceptance,
+ising,original 0.85 Gibbs (positive),19,switches,148
+ising,original 0.85 Gibbs (positive),19,rhat,1.0067822110768418
+ising,original 0.85 Gibbs (positive),19,ess,73.30078168858324
+ising,original 0.85 Gibbs (positive),19,agreement_rhat,1.0021824777279436
+ising,original 0.85 Gibbs (positive),19,agreement_ess,971.4061971408004
+ising,original 0.85 Gibbs (positive),19,mean_positive,0.4939814814814814
+ising,original 0.85 Gibbs (positive),19,mae,0.007019717995363396
+ising,original 0.85 Gibbs (positive),19,max_error,0.014919887120972364
+ising,original 0.85 Gibbs (positive),19,agreement,0.9222395833333333
+ising,original 0.85 Gibbs (positive),19,agreement_error,0.00034487039294373023
+ising,original 0.85 Gibbs (positive),19,mean_magnetization,-0.01203703703703718
+ising,original 0.85 Gibbs (positive),19,magnetization_tv,0.02969013234525302
+ising,original 0.85 Flip (positive),19,seconds,0.14991541698691435
+ising,original 0.85 Flip (positive),19,proposals,603
+ising,original 0.85 Flip (positive),19,accepted,452
+ising,original 0.85 Flip (positive),19,acceptance,0.7495854063018242
+ising,original 0.85 Flip (positive),19,switches,526
+ising,original 0.85 Flip (positive),19,rhat,1.0054118470085522
+ising,original 0.85 Flip (positive),19,ess,514.0633070728825
+ising,original 0.85 Flip (positive),19,agreement_rhat,1.0051855448951348
+ising,original 0.85 Flip (positive),19,agreement_ess,1107.4595327362329
+ising,original 0.85 Flip (positive),19,mean_positive,0.5063657407407408
+ising,original 0.85 Flip (positive),19,mae,0.006881560043526771
+ising,original 0.85 Flip (positive),19,max_error,0.013313306423141158
+ising,original 0.85 Flip (positive),19,agreement,0.9236458333333334
+ising,original 0.85 Flip (positive),19,agreement_error,0.001061379607056323
+ising,original 0.85 Flip (positive),19,mean_magnetization,0.012731481481481621
+ising,original 0.85 Flip (positive),19,magnetization_tv,0.012816650334768462
+ising,original 0.85 Gibbs (dispersed),19,seconds,0.14736912501393817
+ising,original 0.85 Gibbs (dispersed),19,proposals,0
+ising,original 0.85 Gibbs (dispersed),19,accepted,0
+ising,original 0.85 Gibbs (dispersed),19,acceptance,
+ising,original 0.85 Gibbs (dispersed),19,switches,148
+ising,original 0.85 Gibbs (dispersed),19,rhat,1.0067822110768418
+ising,original 0.85 Gibbs (dispersed),19,ess,73.30078168858324
+ising,original 0.85 Gibbs (dispersed),19,agreement_rhat,1.0021824777279436
+ising,original 0.85 Gibbs (dispersed),19,agreement_ess,971.4061971408004
+ising,original 0.85 Gibbs (dispersed),19,mean_positive,0.4939814814814814
+ising,original 0.85 Gibbs (dispersed),19,mae,0.007019717995363396
+ising,original 0.85 Gibbs (dispersed),19,max_error,0.014919887120972364
+ising,original 0.85 Gibbs (dispersed),19,agreement,0.9222395833333333
+ising,original 0.85 Gibbs (dispersed),19,agreement_error,0.00034487039294373023
+ising,original 0.85 Gibbs (dispersed),19,mean_magnetization,-0.01203703703703718
+ising,original 0.85 Gibbs (dispersed),19,magnetization_tv,0.02969013234525302
+ising,original 0.85 Flip (dispersed),19,seconds,0.1513387090235483
+ising,original 0.85 Flip (dispersed),19,proposals,603
+ising,original 0.85 Flip (dispersed),19,accepted,454
+ising,original 0.85 Flip (dispersed),19,acceptance,0.7529021558872305
+ising,original 0.85 Flip (dispersed),19,switches,526
+ising,original 0.85 Flip (dispersed),19,rhat,1.0054118470085522
+ising,original 0.85 Flip (dispersed),19,ess,514.0633070728825
+ising,original 0.85 Flip (dispersed),19,agreement_rhat,1.0051855448951348
+ising,original 0.85 Flip (dispersed),19,agreement_ess,1107.4595327362329
+ising,original 0.85 Flip (dispersed),19,mean_positive,0.5063657407407408
+ising,original 0.85 Flip (dispersed),19,mae,0.006881560043526771
+ising,original 0.85 Flip (dispersed),19,max_error,0.013313306423141158
+ising,original 0.85 Flip (dispersed),19,agreement,0.9236458333333334
+ising,original 0.85 Flip (dispersed),19,agreement_error,0.001061379607056323
+ising,original 0.85 Flip (dispersed),19,mean_magnetization,0.012731481481481621
+ising,original 0.85 Flip (dispersed),19,magnetization_tv,0.012816650334768462
+ising,original 0.85 Gibbs (positive),41,seconds,0.14727049999055453
+ising,original 0.85 Gibbs (positive),41,proposals,0
+ising,original 0.85 Gibbs (positive),41,accepted,0
+ising,original 0.85 Gibbs (positive),41,acceptance,
+ising,original 0.85 Gibbs (positive),41,switches,167
+ising,original 0.85 Gibbs (positive),41,rhat,1.1139486722398928
+ising,original 0.85 Gibbs (positive),41,ess,20.62273215365373
+ising,original 0.85 Gibbs (positive),41,agreement_rhat,1.008741368149057
+ising,original 0.85 Gibbs (positive),41,agreement_ess,887.2691267707744
+ising,original 0.85 Gibbs (positive),41,mean_positive,0.47631944444444446
+ising,original 0.85 Gibbs (positive),41,mae,0.02432441659322269
+ising,original 0.85 Gibbs (positive),41,max_error,0.02990779608572325
+ising,original 0.85 Gibbs (positive),41,agreement,0.9159895833333334
+ising,original 0.85 Gibbs (positive),41,agreement_error,0.006594870392943708
+ising,original 0.85 Gibbs (positive),41,mean_magnetization,-0.047361111111111076
+ising,original 0.85 Gibbs (positive),41,magnetization_tv,0.042454534376607095
+ising,original 0.85 Flip (positive),41,seconds,0.15145604198914953
+ising,original 0.85 Flip (positive),41,proposals,563
+ising,original 0.85 Flip (positive),41,accepted,417
+ising,original 0.85 Flip (positive),41,acceptance,0.7406749555950266
+ising,original 0.85 Flip (positive),41,switches,511
+ising,original 0.85 Flip (positive),41,rhat,1.003527027149005
+ising,original 0.85 Flip (positive),41,ess,422.27266447851343
+ising,original 0.85 Flip (positive),41,agreement_rhat,1.0031115288665138
+ising,original 0.85 Flip (positive),41,agreement_ess,828.2151471071406
+ising,original 0.85 Flip (positive),41,mean_positive,0.48173611111111114
+ising,original 0.85 Flip (positive),41,mae,0.01890774992655602
+ising,original 0.85 Flip (positive),41,max_error,0.031991129419056574
+ising,original 0.85 Flip (positive),41,agreement,0.9117708333333333
+ising,original 0.85 Flip (positive),41,agreement_error,0.010813620392943757
+ising,original 0.85 Flip (positive),41,mean_magnetization,-0.036527777777777715
+ising,original 0.85 Flip (positive),41,magnetization_tv,0.043319044001430176
+ising,original 0.85 Gibbs (dispersed),41,seconds,0.14596374999382533
+ising,original 0.85 Gibbs (dispersed),41,proposals,0
+ising,original 0.85 Gibbs (dispersed),41,accepted,0
+ising,original 0.85 Gibbs (dispersed),41,acceptance,
+ising,original 0.85 Gibbs (dispersed),41,switches,167
+ising,original 0.85 Gibbs (dispersed),41,rhat,1.1139486722398928
+ising,original 0.85 Gibbs (dispersed),41,ess,20.62273215365373
+ising,original 0.85 Gibbs (dispersed),41,agreement_rhat,1.008741368149057
+ising,original 0.85 Gibbs (dispersed),41,agreement_ess,887.2691267707744
+ising,original 0.85 Gibbs (dispersed),41,mean_positive,0.47631944444444446
+ising,original 0.85 Gibbs (dispersed),41,mae,0.02432441659322269
+ising,original 0.85 Gibbs (dispersed),41,max_error,0.02990779608572325
+ising,original 0.85 Gibbs (dispersed),41,agreement,0.9159895833333334
+ising,original 0.85 Gibbs (dispersed),41,agreement_error,0.006594870392943708
+ising,original 0.85 Gibbs (dispersed),41,mean_magnetization,-0.047361111111111076
+ising,original 0.85 Gibbs (dispersed),41,magnetization_tv,0.042454534376607095
+ising,original 0.85 Flip (dispersed),41,seconds,0.15003116702428088
+ising,original 0.85 Flip (dispersed),41,proposals,563
+ising,original 0.85 Flip (dispersed),41,accepted,418
+ising,original 0.85 Flip (dispersed),41,acceptance,0.7424511545293073
+ising,original 0.85 Flip (dispersed),41,switches,511
+ising,original 0.85 Flip (dispersed),41,rhat,1.003527027149005
+ising,original 0.85 Flip (dispersed),41,ess,422.27266447851343
+ising,original 0.85 Flip (dispersed),41,agreement_rhat,1.0031115288665138
+ising,original 0.85 Flip (dispersed),41,agreement_ess,828.2151471071406
+ising,original 0.85 Flip (dispersed),41,mean_positive,0.48173611111111114
+ising,original 0.85 Flip (dispersed),41,mae,0.01890774992655602
+ising,original 0.85 Flip (dispersed),41,max_error,0.031991129419056574
+ising,original 0.85 Flip (dispersed),41,agreement,0.9117708333333333
+ising,original 0.85 Flip (dispersed),41,agreement_error,0.010813620392943757
+ising,original 0.85 Flip (dispersed),41,mean_magnetization,-0.036527777777777715
+ising,original 0.85 Flip (dispersed),41,magnetization_tv,0.043319044001430176
